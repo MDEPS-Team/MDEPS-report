@@ -5,23 +5,29 @@
 <a id="conclusiones"></a>
 # Conclusiones
 
-- Se logró consolidar una solución que resuelve de manera efectiva la fragmentación de la información en la gestión de proyectos. A través del diseño de procesos estandarizados, se demostró que es posible centralizar la gobernanza corporativa, permitiendo que los líderes de proyectos y los administradores mantengan una visión clara y en tiempo real del desempeño de sus portafolios.
+- El desarrollo de Vantage PMO concretó una propuesta de gestión de portafolios que reúne proyectos, tareas, riesgos e indicadores en una estructura común. Los artefactos de análisis y diseño vinculan estas capacidades con las necesidades de los segmentos objetivo; su impacto en la reducción de la fragmentación de información debe evaluarse mediante el uso de la solución por dichos usuarios.
 
-- La estructuración del sistema mediante el modelo de diseño por dominios permitió organizar la complejidad del negocio en módulos independientes y escalables. Este enfoque no solo facilitó el desarrollo simultáneo de diversas funcionalidades, sino que garantiza que la plataforma pueda evolucionar y adaptarse a nuevas reglas de negocio sin comprometer la integridad de la estructura existente.
+- El diseño por dominios permitió organizar las aplicaciones Android y Flutter en los bounded contexts `iam`, `pto`, `gro`, `ass` y `pm`, en correspondencia con el modelo del Capítulo II. Esta organización ofrece una base para separar responsabilidades y mantener la trazabilidad entre las capacidades del negocio, las interfaces y los componentes de software.
 
-- En el Sprint 2 la división en bounded contexts definida en el Capítulo II se trasladó directamente a las aplicaciones móviles: tanto la aplicación Android como la aplicación Flutter organizan su código en los módulos `iam`, `pto`, `gro`, `ass` y `pm`. Esto permitió que la aplicación Android consumiera 37 de los 66 endpoints documentados del backend desplegado en Railway, con el inicio de sesión y el registro ya integrados, mientras la aplicación Flutter replicaba las mismas vistas core con datos de demostración.
+- Las evidencias de implementación muestran distintos niveles de integración entre las plataformas. Android incorpora conexión con el backend desplegado en Railway, incluidos los flujos de inicio de sesión y registro, mientras que la versión Flutter documentada utiliza repositorios en memoria y datos de demostración. La similitud de las interfaces permite comparar los recorridos, pero la integración y la persistencia deben comprobarse por separado en cada aplicación.
 
-- El éxito del primer ciclo de trabajo radicó en la capacidad de autogestión y coordinación del equipo. La implementación de una matriz de responsabilidades clara y el seguimiento riguroso de las métricas de progreso permitieron superar la curva de aprendizaje inicial, asegurando una entrega de valor continua y el cumplimiento estricto de los objetivos estratégicos establecidos para el proyecto.
+- El Product Backlog actualizado organiza 30 historias en tres sprints, con 119 Story Points planificados. La documentación de tareas, commits, pruebas y despliegues permite relacionar el trabajo con las entregas TB1, AV2 y TB2. Estas estimaciones expresan el alcance previsto y no equivalen a una velocidad alcanzada ni a la aceptación de todas las historias.
+
+- La revisión del alcance final permitió precisar las condiciones de aceptación de la sincronización móvil, la captura de evidencias, la gestión de capacidad y el control de acceso. El protocolo de entrevistas de la sección 4.3 establece cómo evaluar los recorridos con usuarios; las conclusiones sobre usabilidad y satisfacción requieren los resultados de esas sesiones.
 
 <a id="recomendaciones"></a>
 
 # Recomendaciones
 
-- Durante el inicio del proyecto, el mayor reto fue la alineación de las diversas herramientas de diseño y construcción para que operaran como un ecosistema unificado. La curva de aprendizaje para integrar el flujo de datos entre las distintas capas del sistema fue pronunciada, lo que inicialmente afectó el ritmo de avance.
+- Mantener contratos de comunicación definidos entre el backend y las aplicaciones, con modelos de datos, validaciones y respuestas de error consistentes. Contrastar la documentación OpenAPI con los servicios consumidos permite detectar diferencias antes de incorporar nuevas funcionalidades.
 
-- Se recomienda formalizar los contratos de comunicación entre los componentes del sistema de manera anticipada. Establecer estos acuerdos desde la fase de diseño permite que los miembros del equipo trabajen de forma independiente con una visión compartida, minimizando errores de integración y optimizando los tiempos de entrega en las etapas finales del ciclo.
+- Integrar Flutter con los Web Services y establecer mecanismos de persistencia y sincronización acordes con el alcance de las historias. Verificar la conservación de datos entre sesiones, la recuperación ante fallos de conexión y la consistencia de la información entre dispositivos.
 
-- Se recomienda conectar la aplicación Flutter con los mismos Web Services que ya consume la aplicación Android, y distribuir la implementación del Sprint 3 entre todos los integrantes del equipo.
+- Validar las operaciones protegidas con distintos roles y sesiones válidas e inválidas. La autorización debe comprobarse en el backend, además de reflejarse en la interfaz, para que las restricciones se mantengan al invocar directamente los endpoints.
+
+- Comprobar la captura de imágenes desde el dispositivo y definir su conservación y asociación con las tareas. Diferenciar las referencias locales de los archivos almacenados en el servidor permite evaluar si las evidencias siguen disponibles después de cerrar la aplicación o acceder desde otro equipo.
+
+- Aplicar el protocolo de entrevistas y la evaluación heurística para priorizar mejoras a partir de problemas observados. Relacionar cada hallazgo con su evidencia, severidad y recomendación, y conservar la fecha y versión de las pruebas, videos y despliegues para distinguir los resultados de cada entrega.
 
 <a id="video-about-the-product"></a>
 # Video About-the-Product
