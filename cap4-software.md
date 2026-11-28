@@ -1,6 +1,7 @@
 <div style="page-break-before: always;"></div>
 
-# IV Product Implementation, Validation & Deployment
+<a id="capitulo-iv-product-implementation-validation"></a>
+# Capítulo IV: Product Implementation & Validation
 
 ## 4.1. Software Configuration Management
 <a id="5-1-software-configuration-management"></a>
@@ -468,6 +469,10 @@ tecnología y entorno de ejecución.
 La Landing Page se encuentra alojada mediante **GitHub Pages**,
 utilizando el repositorio `MDEPS-Landing-page`.
 
+![Repositorio de la Landing Page](assets/images/img.png)
+
+**URL pública de la Landing Page:** https://mdeps-team.github.io/MDEPS-Landing-page/
+
 La configuración contempla las siguientes actividades:
 
 1.  Mantener el código fuente de la Landing Page en el repositorio
@@ -524,6 +529,11 @@ de mantener el entorno en `Development`.
 **Repositorio:** https://github.com/MDEPS-Team/MDEPS-Back-End
 
 **Plataforma:** https://railway.app/
+
+**Documentación pública del backend:** https://mdeps-back-end-production-1d49.up.railway.app/swagger
+
+Android utiliza esta base en RetrofitClient.kt:
+https://mdeps-back-end-production-1d49.up.railway.app/.
 
 #### **Database Deployment**
 
@@ -644,56 +654,48 @@ los servicios REST del backend desplegado en Railway. La API centraliza
 el acceso a la base de datos MySQL, evitando conexiones directas desde
 los clientes móviles.
 
+<a id="42-landing-page-mobile-application-implementation"></a>
 # 4.2. Landing Page & Mobile Application Implementation
 
+<a id="421-sprint-1"></a>
 ## 4.2.1. Sprint 1
 
+<a id="4211-sprint-planning-1"></a>
 ### 4.2.1.1. Sprint Planning 1
 
 En esta sección se presenta la planificación correspondiente al Sprint 1
 de Vantage PMO, incluyendo las historias de usuario seleccionadas, el
-objetivo del sprint y los datos de planificación. La fecha y hora se
-presentan como una programación referencial anterior a la entrega TB1;
-la capacidad de referencia se alinea con los 24 Story Points del alcance
-seleccionado.
+objetivo del sprint y los datos de planificación. La fecha, hora y modalidad conservan el registro de main; la
+capacidad de referencia se alinea con el backlog actualizado.
 
 La distribución de historias de usuario y Story Points considerada en el
 Product Backlog es la siguiente:
 
-| Sprint   | User Stories previstas en el Product Backlog | Story Points |
-|:---------|:---------------------------------------------|:------------:|
-| Sprint 1 | US03, US01, US04, US05, US16, US02, US17     |      24      |
-| Sprint 2 | US11, US12, US13, US07, US09                 |      28      |
-| Sprint 3 | US08, US14, US06, US10, US15                 |      26      |
+| Sprint | Historias previstas en el Product Backlog | Story Points |
+|:-------|:------------------------------------------|:------------:|
+| Sprint 1 | US01, US02, US04, US05, US03, US16, US22, US17, US23, US24, TS01, TS04 | 42 |
+| Sprint 2 | US07, US11, US12, US13, US09, SP01, SP02 | 34 |
+| Sprint 3 | US08, US14, US06, US10, US19, US18, US15, US20, US21, TS02, TS03 | 43 |
 
 | **Sprint \#**                        | **Sprint 1**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |:-------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Date**                             | 2026-10-02 (fecha referencial previa a la entrega TB1 del 2026-10-05)                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Time**                             | 08:00 PM (hora de Lima; horario referencial)                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **Location**                         | Reunión virtual (modalidad referencial de planificación) |
+| **Date** | 2026-10-08 (registro de main) |
+| **Time** | 01:00 PM (registro de main) |
+| **Location** | Zoom (registro de main) |
 | **Prepared By**                      | Fuentes Alvarez, Angiela Stephany                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Attendees**                        | Fuentes Alvarez, Angiela Stephany / Guillen Giraldo, Mike Dylan / Mendoza Machoa, Lionel Snayder / Pacheco Lavado, Rafael Agustin / Quiliano Motta, Kirk Douglas                                                                                                                                                                                                                                                                                                                                        |
 | **Sprint n-1 Review Summary**        | No aplica, debido a que corresponde al primer sprint.                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Sprint n-1 Retrospective Summary** | No aplica, debido a que corresponde al primer sprint.                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Sprint Goal**                      | Permitir que el Project Manager registre y consulte sus proyectos, defina fases e hitos, asigne tareas y actualice su estado para organizar y seguir el trabajo desde un punto centralizado. Complementar este flujo con una Landing Page donde los visitantes conozcan la propuesta de valor y los medios de contacto de Vantage PMO. El objetivo se considerará cumplido cuando las siete historias seleccionadas (US03, US01, US04, US05, US16, US02 y US17) satisfagan sus criterios de aceptación; el seguimiento se realizará mediante la cantidad de historias aceptadas respecto de las siete comprometidas. |
-| **Sprint 1 Velocity**                | 24 Story Points como capacidad de referencia para esta planificación, tomando el alcance seleccionado en el Product Backlog.                                                                                                                                                                                                                                                                                                                                                                            |
-| **Sum of Story Points**              | 24 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Sprint Goal**                      | Permitir que el Project Manager registre y consulte sus proyectos, defina fases e hitos, asigne tareas y actualice su estado para organizar y seguir el trabajo desde un punto centralizado. Complementar este flujo con una Landing Page donde los visitantes conozcan la propuesta de valor y los medios de contacto de Vantage PMO. El objetivo se considerará cumplido cuando las doce historias del backlog actualizado satisfagan sus criterios de aceptación; el seguimiento se realizará mediante la cantidad de historias aceptadas respecto de las doce comprometidas. |
+| **Sprint 1 Velocity** | 42 Story Points como capacidad de referencia del backlog actualizado. |
+| **Sum of Story Points** | 42 Story Points: US01 (3), US02 (5), US04 (3), US05 (3), US03 (5), US16 (3), US22 (1), US17 (2), US23 (2), US24 (2), TS01 (8), TS04 (5). |
 
-Las historias de usuario consideradas para el Sprint 1 son **US03, US01,
-US04, US05, US16, US02 y US17**.
+El alcance del Sprint 1 incluye US01, US02, US04, US05, US03, US16, US22, US17, US23, US24, TS01, TS04.
 
-| **User Story ID** | **Title**                                    |
-|:------------------|:---------------------------------------------|
-| US03              | Consultar el estado de múltiples proyectos   |
-| US01              | Registrar un nuevo proyecto                  |
-| US04              | Asignar tareas a responsables                |
-| US05              | Actualizar el estado de una tarea            |
-| US16              | Conocer la propuesta de valor de Vantage PMO |
-| US02              | Definir fases e hitos del proyecto           |
-| US17              | Consultar medios de contacto del producto    |
 
-------------------------------------------------------------------------
+El alcance incorpora acceso desde la landing, testimonios y boletín (US22–US24), API y seguridad de servicios (TS01 y TS04).
 
+<a id="4212-aspect-leaders-and-collaborators"></a>
 ### 4.2.1.2. Aspect Leaders and Collaborators
 
 En el marco del Sprint 1, se priorizaron las actividades relacionadas
@@ -725,49 +727,277 @@ Sprint**.
 
 ------------------------------------------------------------------------
 
+<a id="4213-sprint-backlog-1"></a>
 ### 4.2.1.3. Sprint Backlog 1
 
-El Sprint Backlog 1 reúne las siete historias de usuario seleccionadas
-para la consulta y el registro de proyectos, la definición de fases e
-hitos, la asignación y actualización de tareas y la presentación pública
-de Vantage PMO y sus medios de contacto. Su alcance corresponde a
-**24 Story Points**, de acuerdo con el Product Backlog de la sección
-**2.4.3**.
+El Sprint Backlog 1 reúne las historias de usuario y actividades priorizadas por el equipo para el desarrollo del Sprint 1 de Vantage PMO. El trabajo está orientado a transformar los requerimientos y necesidades identificados durante las etapas anteriores en propuestas concretas de diseño, planificación y desarrollo de la solución.
 
-Entre las actividades documentadas se encuentran el diseño del Landing
-Page, el desarrollo de la experiencia UX/UI de la aplicación móvil, la
-elaboración de Wireflows y User Flows, la creación de Mock-ups y el
-desarrollo del prototipo. Estas actividades buscan mantener la
-coherencia de la solución con los User Personas, User Journey Maps,
-Empathy Maps y demás artefactos desarrollados durante el proceso de
-Requirements Elicitation & Analysis.
+Durante este sprint se consideran actividades relacionadas con el diseño de la Landing Page, el desarrollo de la experiencia UX/UI de la aplicación móvil, la elaboración de Wireflows y User Flows, la creación de Mock-ups, el desarrollo del prototipo y las funcionalidades correspondientes a las historias de usuario seleccionadas.
 
-#### Sprint Backlog Board
+Las actividades de diseño UX/UI y prototipado de la aplicación se consideran tareas complementarias de apoyo al desarrollo del producto, por lo que no cuentan con un identificador de User Story específico en el Product Backlog.
 
-**Evidencia del tablero de trabajo:**
+**Alcance del backlog actualizado**
 
-<figure>
-<img src="assets/images/chapter-4/sprint_backlog/SprintBacklog.png" alt="Sprint Backlog" />
-<figcaption aria-hidden="true">
-Sprint Backlog
-</figcaption>
-</figure>
+| # Orden | Story ID | Título | Prioridad | Story Points | Sprint |
+|:--------:|:---------|:-------|:---------:|:------------:|:-------:|
+| 1 | US01 | Registrar un nuevo proyecto | Alta | 3 | Sprint 1 |
+| 2 | US02 | Definir fases e hitos del proyecto | Alta | 5 | Sprint 1 |
+| 3 | US04 | Asignar tareas a responsables | Alta | 3 | Sprint 1 |
+| 4 | US05 | Actualizar el estado de una tarea | Alta | 3 | Sprint 1 |
+| 5 | US03 | Consultar el estado de múltiples proyectos | Alta | 5 | Sprint 1 |
+| 6 | US16 | Conocer la propuesta de valor de Vantage PMO | Alta | 3 | Sprint 1 |
+| 7 | US22 | Acceder al registro o inicio de sesión desde el Landing Page | Alta | 1 | Sprint 1 |
+| 8 | US17 | Consultar medios de contacto del producto | Media | 2 | Sprint 1 |
+| 9 | US23 | Consultar testimonios de clientes | Media | 2 | Sprint 1 |
+| 10 | US24 | Suscribirse al boletín informativo | Media | 2 | Sprint 1 |
+| 11 | TS01 | Implementar RESTful API para las capacidades principales | Alta | 8 | Sprint 1 |
+| 12 | TS04 | Implementar autenticación y autorización para los servicios | Alta | 5 | Sprint 1 |
 
-**Trello:** [Aplicaciones
-Móviles](https://trello.com/b/Gzag7ZlN/aplicaciones-moviles)
+**Screenshot del Board**
 
-#### User Stories y Engineering Tasks
+![Sprint Backlog](assets/images/chapter-4/sprint_backlog/SprintBacklog.png)
 
-Las estimaciones y los estados de las tareas US16-T3, US02-T1–US02-T4 y US17-T1–US17-T2 corresponden a las tarjetas visibles en la captura del tablero.
+*Trello:* [Aplicaciones Móviles](https://trello.com/b/Gzag7ZlN/aplicaciones-moviles)
 
-| **User Story ID** | **User Story**                               | **Work-item / Task ID** | **Work-item / Task**              | **Description**                                                                                                                                       | **Estimation (hours)** | **Assigned To** | **Status** |
-|:------------------|:---------------------------------------------|:------------------------|:----------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------:|:----------------|:----------:|
-| US03              | Consultar el estado de múltiples proyectos   | \-                      | \-                                | \-                                                                                                                                                    |           \-           | \-              |     \-     |
-| US01              | Registrar un nuevo proyecto                  | \-                      | \-                                | \-                                                                                                                                                    |           \-           | \-              |     \-     |
-| US04              | Asignar tareas a responsables                | \-                      | \-                                | \-                                                                                                                                                    |           \-           | \-              |     \-     |
-| US05              | Actualizar el estado de una tarea            | \-                      | \-                                | \-                                                                                                                                                    |           \-           | \-              |     \-     |
-| US16              | Conocer la propuesta de valor de Vantage PMO | T001                    | Elaboración de Wireframes         | Diseñar la estructura visual y organización de contenidos del Landing Page considerando las necesidades identificadas durante el proceso de análisis. |           \-           | \-              |     \-     |
-| US16              | Conocer la propuesta de valor de Vantage PMO | T002                    | Elaboración de Mock-ups           | Desarrollar los Mock-ups del Landing Page aplicando los lineamientos visuales y de experiencia de usuario definidos para Vantage PMO.                 |           \-           | \-              |     \-     |
+<table border="1" cellspacing="0" cellpadding="5">
+  <tr>
+    <th>Sprint #</th>
+    <th colspan="7">Sprint 01</th>
+  </tr>
+  <tr>
+    <th colspan="2">User Story</th>
+    <th colspan="2">Work-item / Task</th>
+    <th colspan="4"></th>
+  </tr>
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Description</th>
+    <th>Estimation (hours)</th>
+    <th>Assigned To</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>US16</td>
+    <td>Conocer la propuesta de valor de Vantage PMO</td>
+    <td>T001</td>
+    <td>Elaboración de Wireframes</td>
+    <td>Diseñar la estructura visual y organización de contenidos del Landing Page considerando las necesidades identificadas durante el proceso de análisis.</td>
+    <td>4 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T002</td>
+    <td>Elaboración de Mock-ups</td>
+    <td>Desarrollar los Mock-ups del Landing Page aplicando los lineamientos visuales y de experiencia de usuario definidos para Vantage PMO.</td>
+    <td>5 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>—</td>
+    <td>Diseño UX/UI de la Aplicación Móvil</td>
+    <td>T003</td>
+    <td>Elaboración de Wireframes</td>
+    <td>Diseñar los Wireframes de la aplicación móvil considerando los User Personas y las necesidades identificadas durante el proceso de Needfinding.</td>
+    <td>5 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T004</td>
+    <td>Elaboración de Wireflow Diagrams</td>
+    <td>Definir los flujos de interacción de la aplicación mediante Wireflows asociados a los principales objetivos de los usuarios.</td>
+    <td>4 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T005</td>
+    <td>Elaboración de Mock-ups</td>
+    <td>Desarrollar los Mock-ups de la aplicación móvil incorporando los principios de diseño, arquitectura de información y lineamientos visuales definidos.</td>
+    <td>6 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T006</td>
+    <td>Elaboración de User Flow Diagrams</td>
+    <td>Representar los flujos de interacción esperados para los principales objetivos de los usuarios, incluyendo los caminos principales y alternativos.</td>
+    <td>4 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>—</td>
+    <td>Prototipado de la Aplicación</td>
+    <td>T007</td>
+    <td>Desarrollo del prototipo</td>
+    <td>Integrar los Mock-ups y flujos definidos para construir un prototipo navegable que permita validar la experiencia propuesta.</td>
+    <td>8 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US01</td>
+    <td>Registrar un nuevo proyecto</td>
+    <td>T008</td>
+    <td>Diseño del formulario de registro</td>
+    <td>Definir los campos y elementos de interfaz necesarios para registrar un nuevo proyecto.</td>
+    <td>3 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T009</td>
+    <td>Desarrollo del registro de proyectos</td>
+    <td>Implementar la funcionalidad de registro de proyectos y las validaciones correspondientes.</td>
+    <td>5 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US02</td>
+    <td>Definir fases e hitos del proyecto</td>
+    <td>T010</td>
+    <td>Diseño de fases e hitos</td>
+    <td>Definir la estructura para organizar las fases y los hitos asociados a cada proyecto.</td>
+    <td>3 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T011</td>
+    <td>Gestión de fases e hitos</td>
+    <td>Implementar las operaciones necesarias para registrar y administrar las fases e hitos de un proyecto.</td>
+    <td>5 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US03</td>
+    <td>Consultar el estado de múltiples proyectos</td>
+    <td>T012</td>
+    <td>Diseño de vista del portafolio</td>
+    <td>Diseñar una vista que permita visualizar información general y estados de los proyectos registrados.</td>
+    <td>3 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T013</td>
+    <td>Consulta de proyectos</td>
+    <td>Implementar la consulta y presentación del estado de múltiples proyectos del portafolio.</td>
+    <td>5 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US04</td>
+    <td>Asignar tareas a responsables</td>
+    <td>T014</td>
+    <td>Diseño de asignación de tareas</td>
+    <td>Definir los elementos necesarios para seleccionar tareas y asociarlas con sus responsables.</td>
+    <td>2 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T015</td>
+    <td>Implementación de asignaciones</td>
+    <td>Implementar la funcionalidad para asignar tareas a los integrantes responsables del proyecto.</td>
+    <td>4 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US05</td>
+    <td>Actualizar el estado de una tarea</td>
+    <td>T016</td>
+    <td>Definición de estados de tareas</td>
+    <td>Definir los estados y transiciones que podrá presentar una tarea durante su ciclo de trabajo.</td>
+    <td>2 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T017</td>
+    <td>Actualización del estado de tareas</td>
+    <td>Implementar la funcionalidad para actualizar y consultar el estado de las tareas.</td>
+    <td>4 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US16</td>
+    <td>Conocer la propuesta de valor de Vantage PMO</td>
+    <td>T018</td>
+    <td>Organización de la propuesta de valor</td>
+    <td>Organizar los contenidos que comuniquen los beneficios y principales características de Vantage PMO.</td>
+    <td>2 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T019</td>
+    <td>Integración de contenidos en Landing Page</td>
+    <td>Incorporar la propuesta de valor y sus contenidos en la estructura de la Landing Page.</td>
+    <td>3 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td>US17</td>
+    <td>Consultar medios de contacto del producto</td>
+    <td>T020</td>
+    <td>Diseño de sección de contacto</td>
+    <td>Definir la estructura visual de la sección destinada a presentar los medios de contacto del producto.</td>
+    <td>2 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Listo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>T021</td>
+    <td>Integración de medios de contacto</td>
+    <td>Incorporar los medios de contacto disponibles en la Landing Page de Vantage PMO.</td>
+    <td>3 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Listo</td>
+  </tr>
+</table>
+
+
+**Tarjetas adicionales visibles en la captura de Trello**
+
+Las referencias de la captura se conservan separadas de los IDs T001–T021.
+
+| User Story ID | User Story | Task ID | Task | Description | Hours | Assigned To | Status |
+|:--------------|:-----------|:--------|:-----|:------------|:-----:|:------------|:-------|
 | US16 | Conocer la propuesta de valor de Vantage PMO | US16-T3 | Validar presentación de la propuesta de valor | Validar la presentación de la propuesta de valor de Vantage PMO. | 2 | \- | To-do |
 | US02 | Definir fases e hitos del proyecto | US02-T1 | Implementar formulario de fases e hitos | Implementar formulario de fases e hitos. | 4 | \- | To-do |
 | US02 | Definir fases e hitos del proyecto | US02-T2 | Guardar fases e hitos asociados al proyecto | Guardar fases e hitos asociados al proyecto. | 5 | \- | To-do |
@@ -775,14 +1005,8 @@ Las estimaciones y los estados de las tareas US16-T3, US02-T1–US02-T4 y US17-T
 | US02 | Definir fases e hitos del proyecto | US02-T4 | Probar relación entre proyectos, fases e hitos | Probar la relación entre proyectos, fases e hitos. | 2 | \- | To-do |
 | US17 | Consultar medios de contacto del producto | US17-T1 | Implementar sección de medios de contacto | Implementar la sección de medios de contacto del producto. | 2 | \- | To-do |
 | US17 | Consultar medios de contacto del producto | US17-T2 | Verificar enlaces de contacto y diseño responsive | Verificar los enlaces de contacto y el diseño responsive. | 1 | \- | To-do |
-| \-                | \-                                           | T003                    | Elaboración de Wireframes         | Diseñar los Wireframes de las aplicaciones móviles considerando los User Personas y las necesidades identificadas durante el proceso de Needfinding.  |           \-           | \-              |     \-     |
-| \-                | \-                                           | T004                    | Elaboración de Wireflow Diagrams  | Definir los flujos de interacción de las aplicaciones mediante Wireflows asociados a los principales objetivos de los usuarios.                       |           \-           | \-              |     \-     |
-| \-                | \-                                           | T005                    | Elaboración de Mock-ups           | Desarrollar los Mock-ups de la aplicación móvil incorporando los principios de diseño, arquitectura de información y lineamientos visuales definidos. |           \-           | \-              |     \-     |
-| \-                | \-                                           | T006                    | Elaboración de User Flow Diagrams | Representar los flujos de interacción esperados para los principales objetivos de los usuarios, incluyendo los caminos principales y alternativos.    |           \-           | \-              |     \-     |
-| \-                | \-                                           | T007                    | Desarrollo del prototipo          | Integrar los Mock-ups y flujos definidos para construir un prototipo navegable que permita validar la experiencia propuesta.                          |           \-           | \-              |     \-     |
 
-------------------------------------------------------------------------
-
+<a id="4214-development-evidence-for-sprint-review"></a>
 ### 4.2.1.4. Development Evidence for Sprint Review
 
 Durante el Sprint 1 se registraron avances en la implementación de los
@@ -821,6 +1045,7 @@ El commit inicial de Android, `e8a7b59` del 2026-10-02 (UTC), contiene
 `1c28135` del 2026-11-09 (UTC). Estos registros se distinguen de las
 implementaciones posteriores de las aplicaciones móviles.
 
+<a id="4215-testing-suite-evidence-for-sprint-review"></a>
 ### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
 Durante el Sprint 1 se documentó una suite de pruebas automatizadas para
@@ -975,6 +1200,7 @@ de las pruebas:
 
 ------------------------------------------------------------------------
 
+<a id="4216-execution-evidence-for-sprint-review"></a>
 ### 4.2.1.6. Execution Evidence for Sprint Review
 
 La versión de la Landing Page registrada al cierre de TB1 presenta la
@@ -1050,76 +1276,98 @@ representación JSON de las políticas de administración.*
 
 ------------------------------------------------------------------------
 
+<a id="4217-services-documentation-evidence-for-sprint-review"></a>
 ### 4.2.1.7. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 1 se documentaron y verificaron servicios REST del
-backend de Vantage PMO mediante la interfaz interactiva de Swagger. La
-documentación disponible en el informe identifica distintos bounded
-contexts, entre ellos **Authentication, Projects y Analytics**.
+Durante el Sprint 1 se documentaron con OpenAPI los Web Services del backend de Vantage PMO. La documentación se genera con Swagger (`AddSwaggerGen`, `UseSwagger` y `UseSwaggerUI` en `Program.cs`) a partir de los controladores incorporados en el commit `062e857` del repositorio [MDEPS-Team/MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End). La especificación publicada (`Vantage PMO API`, versión `v1`, OpenAPI 3.0.4) reúne 66 operaciones agrupadas en 33 recursos: 40 `GET`, 12 `POST`, 9 `PUT`, 3 `PATCH` y 2 `DELETE`.
 
-Los controladores incorporados en el commit `062e857` definen las
-operaciones de autenticación, consulta y gestión de proyectos descritas
-a continuación. Las respuestas indicadas son los contratos documentados
-en el código; la ejecución visible en las capturas corresponde a
-`GET /api/v1/admin-policy`.
+**Documentación desplegada:** [https://mdeps-back-end-production-1d49.up.railway.app/swagger](https://mdeps-back-end-production-1d49.up.railway.app/swagger)
 
-Las capturas de Swagger y de la ejecución de peticiones se presentan en
-la sección **4.2.1.6. Execution Evidence for Sprint Review**.
+**Especificación OpenAPI (JSON):** [https://mdeps-back-end-production-1d49.up.railway.app/swagger/v1/swagger.json](https://mdeps-back-end-production-1d49.up.railway.app/swagger/v1/swagger.json)
 
-#### Endpoints documentados
+La siguiente tabla presenta los endpoints documentados, con el verbo HTTP, la sintaxis de llamada, los parámetros y las respuestas declaradas en la especificación. Todas las rutas se invocan sobre la URL base `https://mdeps-back-end-production-1d49.up.railway.app`.
 
-| **Bounded Context** | **HTTP Method** | **Endpoint / Route** | **Description** | **Parameters** | **Response** |
-|:--------------------|:---------------:|:---------------------|:----------------|:---------------|:-------------|
-| Authentication | POST | `/api/v1/authentication/sign-in` | Autenticar al usuario. | Cuerpo JSON: `username`, `password`. | HTTP 200: usuario autenticado y token JWT. |
-| Authentication | POST | `/api/v1/authentication/sign-up` | Registrar la cuenta y su perfil. | Cuerpo JSON: `fullName`, `username`, `role`, `dateOfBirth`, `email`, `password`, `confirmPassword`. | HTTP 200: identificador del usuario y mensaje de creación; HTTP 400 o 409 según la validación. |
-| Projects | GET | `/api/v1/projects` | Consultar los proyectos disponibles (US03). | Sin parámetros de entrada. | HTTP 200: colección de `ProjectResource`. |
-| Projects | GET | `/api/v1/projects/{id}` | Consultar el detalle de un proyecto (US03). | `id`: identificador entero en la ruta. | HTTP 200: `ProjectResource`; HTTP 404 si el proyecto no existe. |
-| Projects | POST | `/api/v1/projects` | Registrar un proyecto (US01), incluyendo los hitos admitidos por el recurso (US02). | Cuerpo `CreateProjectResource`: `name`, `category`, `description`, `progress`, `status`, `startDate`, `endDate`, `dueDate`, `manager`, `userId`, `teamMembers`, `milestones`. | HTTP 201: `ProjectResource` y ubicación del recurso creado. |
-| Projects | PUT | `/api/v1/projects/{id}` | Actualizar la información del proyecto. | `id` en la ruta y cuerpo `UpdateProjectResource`. | HTTP 200: proyecto actualizado; HTTP 400 o 404 según el resultado. |
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| AdminPolicy | Get admin policy | GET | `/api/v1/admin-policy` | — | 200 OK |
+| AdminPolicy | Update admin policy | PUT | `/api/v1/admin-policy` | Body `UpdateAdminPolicyResource` | 200 OK |
+| Analytics | Get all analytics dashboards | GET | `/api/v1/analytics` | — | 200 Analytics dashboards found. (`AnalyticsDashboardResource[]`) |
+| Authentication | Sign in | POST | `/api/v1/authentication/sign-in` | Body `SignInResource` | 200 The user was authenticated (`AuthenticatedUserResource`); 400 Invalid username or password |
+| Authentication | Sign-up | POST | `/api/v1/authentication/sign-up` | Body `SignUpResource` | 200 The user and profile were created successfully; 400 The sign-up data is invalid; 409 The username or email is already taken |
+| BoardMembers | Get board members by board | GET | `/api/v1/board-members` | `boardId` (consulta) | 200 OK |
+| Boards | Get all boards | GET | `/api/v1/boards` | — | 200 OK |
+| Branding | Get branding settings | GET | `/api/v1/branding` | — | 200 OK |
+| Branding | Update branding settings | PUT | `/api/v1/branding` | Body `UpdateBrandingResource` | 200 OK |
+| ChatInsights | Get AI insights for a chat | GET | `/api/v1/chat-insights` | `chatId` (consulta) | 200 Insights found. (`ChatInsightResource[]`) |
+| ChatMessages | Get all chat messages | GET | `/api/v1/chat-messages` | — | 200 Messages found. (`ChatMessageResource[]`) |
+| ChatMessages | Create a chat message | POST | `/api/v1/chat-messages` | Body `CreateChatMessageResource` | 201 Message created. (`ChatMessageResource`); 400 Invalid message data. |
+| ChatPinnedAssets | Get pinned assets for a chat | GET | `/api/v1/chat-pinned-assets` | `chatId` (consulta) | 200 Pinned assets found. (`ChatPinnedAssetResource[]`) |
+| Chats | Get all chats | GET | `/api/v1/chats` | — | 200 Chats found. (`ChatResource[]`) |
+| Chats | Create a chat | POST | `/api/v1/chats` | Body `CreateChatResource` | 201 Chat created. (`ChatResource`); 400 Invalid chat data. |
+| Chats | Partially update a chat | PATCH | `/api/v1/chats/{id}` | `id` (ruta), Body `PatchChatResource` | 200 Chat updated. (`ChatResource`); 404 Chat not found. |
+| ChatUsers | Get all chat users | GET | `/api/v1/chat-users` | — | 200 Chat users found. (`ChatUserResource[]`) |
+| CollaborationTasks | Get dashboard or collaboration tasks | GET | `/api/v1/tasks` | `boardId` (consulta), `scope` (consulta) | 200 OK |
+| CollaborationTasks | Create a collaboration task | POST | `/api/v1/tasks` | Body `CreateCollaborationTaskResource` | 200 OK |
+| CollaborationTasks | Update a collaboration task | PUT | `/api/v1/tasks/{id}` | `id` (ruta), Body `UpdateCollaborationTaskResource` | 200 OK |
+| CollaborationTasks | Delete a collaboration task | DELETE | `/api/v1/tasks/{id}` | `id` (ruta) | 200 OK |
+| ComplianceMetrics | Get compliance metrics | GET | `/api/v1/compliance-metrics` | — | 200 Compliance metrics found. (`ComplianceMetricsResource[]`) |
+| Departments | Get all departments | GET | `/api/v1/departments` | — | 200 Departments found. (`DepartmentResource[]`) |
+| Endorsements | Get endorsements by user id | GET | `/api/v1/endorsements` | `userId` (consulta) | 200 Endorsements found. |
+| LoginAttempts | Get recent login attempts | GET | `/api/v1/login-attempts` | — | 200 OK |
+| Meetings | Get all meetings | GET | `/api/v1/meetings` | — | 200 Meetings found. (`MeetingResource[]`) |
+| Meetings | Create a meeting | POST | `/api/v1/meetings` | Body `CreateMeetingResource` | 201 Meeting created. (`MeetingResource`); 400 Invalid meeting data. |
+| Meetings | Get meeting by id | GET | `/api/v1/meetings/{id}` | `id` (ruta) | 200 Meeting found. (`MeetingResource`); 404 Meeting not found. |
+| Meetings | Convert a meeting agreement into a collaboration task | POST | `/api/v1/meetings/{meetingId}/agreements/{agreementId}/convert-to-task` | `meetingId` (ruta), `agreementId` (ruta) | 200 Agreement converted. (`ConvertAgreementResultResource`); 404 Meeting or agreement not found. |
+| Meetings | Export meeting minutes | GET | `/api/v1/meetings/{id}/minutes/export` | `id` (ruta), `format` (consulta), `attendees` (consulta), `agenda` (consulta), `minutes` (consulta), `agreements` (consulta) | 200 Minutes exported.; 404 Meeting not found. |
+| Profiles | Get a profile by id | GET | `/api/v1/profiles/{id}` | `id` (ruta) | 200 The profile was found. (`ProfileResource`); 404 The profile does not exist. |
+| Profiles | Update a profile | PATCH | `/api/v1/profiles/{id}` | `id` (ruta), Body `UpdateProfileResource` | 200 The profile was updated. (`ProfileResource`); 400 The profile data is invalid.; 404 The profile does not exist.; 409 The email is already registered. |
+| Profiles | Get a profile by email | GET | `/api/v1/profiles` | `email` (consulta) | 200 The profile was found. (`ProfileResource`); 400 The email query parameter is missing.; 404 The profile does not exist. |
+| ProfileSkills | Get profile skills by user id | GET | `/api/v1/profile-skills` | `userId` (consulta) | 200 Skills found. |
+| Projects | Get all projects | GET | `/api/v1/projects` | — | 200 Projects found. (`ProjectResource[]`) |
+| Projects | Create a project | POST | `/api/v1/projects` | Body `CreateProjectResource` | 201 Project created. (`ProjectResource`); 400 Invalid project data. |
+| Projects | Get a project by id | GET | `/api/v1/projects/{id}` | `id` (ruta) | 200 Project found. (`ProjectResource`); 404 Project not found. |
+| Projects | Update a project | PUT | `/api/v1/projects/{id}` | `id` (ruta), Body `UpdateProjectResource` | 200 Project updated. (`ProjectResource`); 400 Invalid project data.; 404 Project not found. |
+| Reports | Get all executive project reports | GET | `/api/v1/reports` | — | 200 Reports found. (`ReportResource[]`) |
+| ResourcePlanning | Get all resource planning dashboards | GET | `/api/v1/resource-planning` | — | 200 Resource planning dashboards found. (`ResourcePlanningDashboardResource[]`) |
+| RiskMatrix | Get risk matrices | GET | `/api/v1/risk-matrix` | — | 200 Risk matrices found. (`RiskMatrixResource[]`) |
+| Risks | Get all risks | GET | `/api/v1/risks` | — | 200 Risks found. (`RiskResource[]`) |
+| Schedule | Get all schedule items | GET | `/api/v1/schedule` | — | 200 Schedule items found. (`ScheduleItemResource[]`) |
+| Stats | Get stats by user id or list all portfolio stats | GET | `/api/v1/stats` | `userId` (consulta) | 200 Stats found. |
+| Subscription | Get subscription | GET | `/api/v1/subscription` | — | 200 OK |
+| Subscription | Update subscription | PUT | `/api/v1/subscription` | Body `UpdateSubscriptionResource` | 200 OK |
+| Subscription | Renew subscription | GET | `/api/v1/subscription/{id}/renew` | `id` (ruta) | 200 OK |
+| SupportTickets | Get all support tickets | GET | `/api/v1/support-tickets` | — | 200 Support tickets found. (`SupportTicketResource[]`) |
+| SupportTickets | Create a support ticket | POST | `/api/v1/support-tickets` | Body `CreateSupportTicketResource` | 201 Support ticket created. (`SupportTicketResource`); 400 Invalid support ticket data. |
+| SupportTickets | Update a support ticket | PUT | `/api/v1/support-tickets/{id}` | `id` (ruta), Body `UpdateSupportTicketResource` | 200 Support ticket updated. (`SupportTicketResource`); 400 Invalid support ticket data.; 404 Support ticket not found. |
+| SystemSettings | Get system settings | GET | `/api/v1/system-settings` | — | 200 OK |
+| SystemSettings | Update system settings | PUT | `/api/v1/system-settings` | Body `UpdateSystemSettingsResource` | 200 OK |
+| Users | Get profile by user id | GET | `/api/v1/users/{id}` | `id` (ruta) | 200 The profile was found. (`ProfileResource`); 404 The profile does not exist. |
+| Users | Update profile or password by user id | PATCH | `/api/v1/users/{id}` | `id` (ruta), Body `FrontPatchUserResource` | 200 The profile was updated. (`ProfileResource`) |
+| Users | Sign-in, find by email, or list users | GET | `/api/v1/users` | `email` (consulta), `username` (consulta), `password` (consulta) | 200 Resources were found. |
+| Users | Register user (front-end contract) | POST | `/api/v1/users` | Body `FrontSignUpResource` | 201 User created. (`FrontSignInUserResource`) |
+| UserSchedules | Operación de UserSchedules | POST | `/api/v1/user-schedules` | Body `CreateScheduleResource` | 200 OK (`ScheduleResource`) |
+| UserSchedules | Operación de UserSchedules | GET | `/api/v1/user-schedules/{id}` | `id` (ruta) | 200 OK (`ScheduleResource`) |
+| UserSchedules | Operación de UserSchedules | PUT | `/api/v1/user-schedules/{id}` | `id` (ruta), Body `UpdateScheduleResource` | 200 OK |
+| UserSchedules | Operación de UserSchedules | DELETE | `/api/v1/user-schedules/{id}` | `id` (ruta) | 200 OK |
+| UserSchedules | Operación de UserSchedules | GET | `/api/v1/user-schedules/user/{userId}` | `userId` (ruta) | 200 OK (`ScheduleResource[]`) |
+| UserSchedules | Operación de UserSchedules | GET | `/api/v1/user-schedules/user/{userId}/range` | `userId` (ruta), `startDate` (consulta), `endDate` (consulta) | 200 OK (`ScheduleResource[]`) |
+| UserSettings | Get user settings | GET | `/api/v1/user-settings` | — | 200 User settings found. (`UserSettingsResource`); 404 User settings not found. |
+| UserSettings | Update user settings | PUT | `/api/v1/user-settings` | Body `UpdateUserSettingsResource` | 200 User settings updated. (`UserSettingsResource`); 404 User settings not found. |
+| WorkspaceSelection | Get workspace selection by user id | GET | `/api/v1/workspace-selection` | `userId` (consulta) | 200 Workspace selection found. (`WorkspaceSelectionResource`); 404 Workspace selection not found. |
+| WorkspaceSelection | Save workspace selection | POST | `/api/v1/workspace-selection` | Body `CreateWorkspaceSelectionResource` | 201 Workspace selection saved. (`WorkspaceSelectionResource`); 400 Invalid workspace selection data. |
 
-La captura general también muestra `GET /api/v1/analytics`. Esta operación
-se relaciona con US11 y se distingue del alcance comprometido del Sprint 1.
+La interacción con la documentación desplegada y un ejemplo de respuesta con datos de muestra se presentan en la sección 4.2.2.7.
 
-**Documentación de servicios registrada en la captura:** [Swagger UI](https://mdeps-back-end-production.up.railway.app/swagger).
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [MDEPS-Team/MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | main | 062e857 | feat: backend migration | — | 2026-10-03 |
 
-**Definición OpenAPI registrada en la captura:** [Swagger JSON](https://mdeps-back-end-production.up.railway.app/swagger/v1/swagger.json).
 
-La siguiente solicitud reproduce la consulta visible en la captura de ejecución:
+**Consulta complementaria del registro de ejecución**
 
-```bash
-curl -X GET 'https://mdeps-back-end-production.up.railway.app/api/v1/admin-policy' -H 'accept: */*'
-```
+La captura assets/img7.png muestra GET /api/v1/admin-policy, sin parámetros, con HTTP 200 y JSON de políticas. Acredita lectura, no creación con POST ni una comprobación independiente de persistencia en MySQL.
 
-La respuesta mostrada es HTTP **200**. Entre los campos visibles del JSON
-se encuentran `passwordPolicy` con valor `moderate`, `mfaRequired` con
-valor `true` y `sessionTimeout` con valor `30`.
-
-**Repositorio de Web Services:**
-[MDEPS-Team/MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End).
-
-#### Evidencia de documentación y ejecución
-
-<figure>
-<img src="assets/img5.png" alt="Swagger - documentación de servicios" />
-<figcaption aria-hidden="true">
-Swagger - documentación de servicios
-</figcaption>
-</figure>
-<figure>
-<img src="assets/img7.png" alt="Swagger - ejecución de endpoint" />
-<figcaption aria-hidden="true">
-Swagger - ejecución de endpoint
-</figcaption>
-</figure>
-
-**Commits relacionados con la documentación de servicios:**
-
-| **Repository**                                                            | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
-|:--------------------------------------------------------------------------|:-----------|:--------------|:-------------------|:------------------------|:------------------------|
-| [MDEPS-Team/MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | main | [062e857](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/062e85788c3d756926cc1bb5a2e93f3f95262508) | feat: backend migration | \- | 2026-10-04 |
-
-------------------------------------------------------------------------
-
+<a id="4218-software-deployment-evidence-for-sprint-review"></a>
 ### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
 La solución Vantage PMO contempla una Landing Page, servicios backend
@@ -1148,7 +1396,7 @@ El código fuente se encuentra en el repositorio `MDEPS-Landing-page`.
 
 **Plataforma:** [GitHub Pages](https://pages.github.com/)
 
-**URL desplegada:** -
+**URL desplegada:** https://mdeps-team.github.io/MDEPS-Landing-page/
 
 #### Backend and Database Deployment
 
@@ -1200,6 +1448,14 @@ mientras que la versión multiplataforma utiliza Flutter y Dart.
 
 ------------------------------------------------------------------------
 
+
+**Publicación de la Landing Page registrada en main**
+
+- **Landing Page:** el repositorio [MDEPS-Team/MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) se publicó con GitHub Pages a partir de la rama `main`, con el archivo `index.html` en la raíz. Los archivos se subieron el 2026-10-05 (commits `7e53621`, `be5861e` y `f386787`). La captura muestra el repositorio con el despliegue `github-pages` activo. URL pública: [https://mdeps-team.github.io/MDEPS-Landing-page/](https://mdeps-team.github.io/MDEPS-Landing-page/).
+
+![Repositorio con GitHub Pages](assets/images/img.png)
+
+<a id="4219-team-collaboration-insights-during-sprint"></a>
 ### 4.2.1.9. Team Collaboration Insights during Sprint
 
 La matriz LACX de la sección **4.2.1.2** registra las responsabilidades
@@ -1261,16 +1517,29 @@ volumen de commits con la calidad o el esfuerzo individual.
 
 ------------------------------------------------------------------------
 
+
+**Recuento complementario sin merges**
+
+Esta tabla excluye merges, a diferencia del recuento anterior.
+
+| Repositorio | Fuentes Alvarez, Angiela Stephany | Guillen Giraldo, Mike Dylan | Mendoza Machoa, Lionel Snayder | Pacheco Lavado, Rafael Agustin | Quiliano Motta, Kirk Douglas |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| MDEPS-Back-End | 0 | 0 | 1 | 1 | 1 |
+| MDEPS-Landing-page | 0 | 0 | 2 | 1 | 1 |
+| MDEPS-Front-End | 0 | 0 | 0 | 0 | 1 |
+
+<a id="422-sprint-2"></a>
 ### 4.2.2. Sprint 2 — AV2
 
 <a id="4-2-2-sprint-2"></a>
 
-El Sprint 2 comprende US11, US12, US13, US07 y US09, con 28 Story Points,
-y los spikes SP01 y SP02. Las evidencias de código se contrastan con la
+El Sprint 2 comprende US11, US12, US13, US07 y US09 (28 puntos),
+y los spikes SP01 y SP02 (6 puntos), con un total de 34 Story Points. Las evidencias de código se contrastan con la
 actividad posterior a TB1 disponible en los repositorios: del 2026-10-06
 al 2026-11-11 (UTC). Este intervalo es un corte documental del historial;
 la fecha de planificación se presenta como programación referencial.
 
+<a id="4221-sprint-planning-2"></a>
 #### 4.2.2.1. Sprint Planning 2
 
 <a id="4-2-2-1-sprint-planning-2"></a>
@@ -1284,14 +1553,14 @@ la fecha de planificación se presenta como programación referencial.
 | **Attendees (to planning meeting)** | Participantes previstos: Fuentes Alvarez, Angiela Stephany; Guillen Giraldo, Mike Dylan; Mendoza Machoa, Lionel Snayder; Pacheco Lavado, Rafael Agustin; Quiliano Motta, Kirk Douglas. |
 | **Sprint 1 Review Summary** | El corte TB1 registra la implementación inicial del backend, la incorporación de la landing y una suite de cuatro pruebas del módulo Analytics. El repositorio Android contiene su inicialización; Flutter comienza su historial en noviembre. Véase 4.2.1.4–4.2.1.9. |
 | **Sprint 1 Retrospective Summary** | Oportunidades identificadas al revisar las evidencias: mantener trazabilidad entre historias y pruebas; distinguir cambios de código de resultados de ejecución; registrar los avances por plataforma y separar la fecha de un commit de la fecha de despliegue. |
-| **Sprint 2 Goal** | Permitir al Project Manager consultar indicadores, elaborar reportes y detectar riesgos y alertas para apoyar el seguimiento del portafolio, incorporando la centralización documental prevista. El cumplimiento se evaluará mediante las historias aceptadas respecto de las cinco comprometidas, usando sus criterios de aceptación. |
-| **Sprint 2 Velocity** | 28 Story Points como capacidad de referencia, alineada con el alcance seleccionado. |
-| **Sum of Story Points** | 28 Story Points: US11 (5), US12 (8), US13 (5), US07 (5), US09 (5). |
+| **Sprint 2 Goal** | Permitir al Project Manager consultar indicadores, elaborar reportes y detectar riesgos y alertas para apoyar el seguimiento del portafolio, incorporando la centralización documental prevista. El cumplimiento se evaluará mediante las historias aceptadas respecto de las siete historias comprometidas, incluidos los spikes, usando sus criterios de aceptación. |
+| **Sprint 2 Velocity** | 34 Story Points como capacidad de referencia del backlog actualizado. |
+| **Sum of Story Points** | 34 Story Points: US07 (5), US11 (5), US12 (8), US13 (5), US09 (5), SP01 (3), SP02 (3). |
 
 El resumen retrospectivo expresa conclusiones de la revisión documental,
-no una transcripción de intervenciones en una ceremonia. SP01 y SP02
-conservan su naturaleza de investigación y no se suman a los 28 puntos.
+no una transcripción de intervenciones en una ceremonia. SP01 y SP02 aportan 3 puntos cada uno: 28 puntos funcionales y 6 de investigación, para un total de 34.
 
+<a id="4222-aspect-leaders-and-collaborators"></a>
 #### 4.2.2.2. Aspect Leaders and Collaborators
 
 <a id="4-2-2-2-aspect-leaders-and-collaborators"></a>
@@ -1335,6 +1604,7 @@ identificadas en GitHub se detallan en 4.2.2.4 y 4.2.2.9. El alcance de
 las responsabilidades documentales comprende la revisión de artefactos
 previos para AV2 y se distingue de las historias de desarrollo móvil.
 
+<a id="4223-sprint-backlog-2"></a>
 #### 4.2.2.3. Sprint Backlog 2
 
 <a id="4-2-2-3-sprint-backlog-2"></a>
@@ -1345,15 +1615,15 @@ Product Backlog. El tablero de referencia es
 
 **Historias incluidas en el Sprint 2**
 
-| **Story ID** | **Title**                                                                   | **Priority** | **Epic** | **Story Points** |
-|:-------------|:----------------------------------------------------------------------------|:------------:|:--------:|:----------------:|
-| US11         | Consultar indicadores de desempeño                                          |     Alta     |   EP06   |        5         |
-| US12         | Generar reportes de desempeño                                               |     Alta     |   EP06   |        8         |
-| US13         | Recibir alertas sobre eventos relevantes                                    |     Alta     |   EP07   |        5         |
-| US07         | Registrar y realizar seguimiento de riesgos                                 |     Alta     |   EP03   |        5         |
-| US09         | Centralizar documentos de los proyectos                                     |    Media     |   EP05   |        5         |
-| SP01         | Investigar estrategia de persistencia y sincronización de información móvil |     Alta     |   EP07   |        \-        |
-| SP02         | Investigar tecnología externa para notificaciones móviles                   |     Alta     |   EP07   |        \-        |
+| # Orden | Story ID | Título | Prioridad | Story Points | Sprint |
+|:--------:|:---------|:-------|:---------:|:------------:|:-------:|
+| 13 | US07 | Registrar y realizar seguimiento de riesgos | Alta | 5 | Sprint 2 |
+| 14 | US11 | Consultar indicadores de desempeño | Alta | 5 | Sprint 2 |
+| 15 | US12 | Generar reportes de desempeño | Alta | 8 | Sprint 2 |
+| 16 | US13 | Recibir alertas sobre eventos relevantes | Alta | 5 | Sprint 2 |
+| 17 | US09 | Centralizar documentos de los proyectos | Media | 5 | Sprint 2 |
+| 18 | SP01 | Investigar estrategia de persistencia y sincronización de información móvil | Alta | 3 | Sprint 2 |
+| 19 | SP02 | Investigar tecnología externa para notificaciones móviles | Alta | 3 | Sprint 2 |
 
 **Actividades técnicas identificadas en el código**
 
@@ -1385,33 +1655,244 @@ AV2. Su clasificación transversal evita adjudicarles identificadores de
 User Stories o de tarjetas que el reporte no especifica.
 
 
+
+**Registro de tareas de ingeniería incorporado en main**
+
+<table border="1" cellspacing="0" cellpadding="5">
+  <tr>
+    <th>Sprint #</th>
+    <th colspan="7">Sprint 02</th>
+  </tr>
+  <tr>
+    <th colspan="2">User Story</th>
+    <th colspan="2">Work-item / Task</th>
+    <th colspan="4"></th>
+  </tr>
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Description</th>
+    <th>Estimation (hours)</th>
+    <th>Assigned To</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>US07</td>
+    <td>Registrar y realizar seguimiento de riesgos</td>
+    <td>T022</td>
+    <td>Diseño del módulo de riesgos</td>
+    <td>Definir la estructura y los campos necesarios para registrar riesgos asociados a los proyectos.</td>
+    <td>4 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T023</td>
+    <td>Implementación de gestión de riesgos</td>
+    <td>Desarrollar las funcionalidades para registrar, consultar y actualizar los riesgos identificados en los proyectos.</td>
+    <td>8 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US09</td>
+    <td>Centralizar documentos de los proyectos</td>
+    <td>T024</td>
+    <td>Diseño del repositorio documental</td>
+    <td>Definir la estructura de organización y clasificación de los documentos asociados a cada proyecto.</td>
+    <td>4 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T025</td>
+    <td>Implementación de gestión documental</td>
+    <td>Desarrollar las operaciones necesarias para registrar, almacenar y consultar documentos de los proyectos.</td>
+    <td>8 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US11</td>
+    <td>Consultar indicadores de desempeño</td>
+    <td>T026</td>
+    <td>Diseño de indicadores de desempeño</td>
+    <td>Definir los indicadores y elementos visuales necesarios para presentar información sobre el desempeño del portafolio.</td>
+    <td>4 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T027</td>
+    <td>Implementación de consulta de indicadores</td>
+    <td>Desarrollar la consulta y presentación de indicadores de desempeño de los proyectos.</td>
+    <td>8 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US12</td>
+    <td>Generar reportes de desempeño</td>
+    <td>T028</td>
+    <td>Diseño de estructura de reportes</td>
+    <td>Definir la estructura y los datos que serán incluidos en los reportes de desempeño de los proyectos.</td>
+    <td>4 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T029</td>
+    <td>Desarrollo de generación de reportes</td>
+    <td>Implementar la generación de reportes utilizando la información disponible de los indicadores y proyectos.</td>
+    <td>10 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US13</td>
+    <td>Recibir alertas sobre eventos relevantes</td>
+    <td>T030</td>
+    <td>Diseño de alertas y notificaciones</td>
+    <td>Identificar los eventos relevantes y definir los criterios para generar alertas y notificaciones a los usuarios.</td>
+    <td>4 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T031</td>
+    <td>Implementación de notificaciones</td>
+    <td>Desarrollar la funcionalidad para generar y presentar alertas relacionadas con eventos relevantes de los proyectos.</td>
+    <td>8 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Por confirmar</td>
+  </tr>
+</table>
+
+<a id="4224-development-evidence-for-sprint-review"></a>
 #### 4.2.2.4. Development Evidence for Sprint Review
 
-<a id="4-2-2-4-development-evidence-for-sprint-review"></a>
+Durante el Sprint 2 el avance de implementación se concentró en las aplicaciones móviles y en la Landing Page:
 
-Los siguientes commits documentan avances de Android, Flutter y landing.
-La columna de rama identifica su integración en el historial consultado
-de main; las ramas de trabajo se identifican mediante los Pull Requests
-en 4.2.2.9. Las fechas corresponden al committer en UTC.
+- **Aplicación nativa Android** ([MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End)), desarrollada en Kotlin con Jetpack Compose y organizada por bounded contexts (`iam`, `pto`, `gro`, `ass`, `pm`). Se implementaron el inicio de sesión con autenticación biométrica (`androidx.biometric`), el registro multipaso y la recuperación de contraseña, la persistencia local con Room y DataStore, el acceso a la galería para el avatar del perfil, la gestión de proyectos y tareas con tablero Kanban y Roadmap, la generación y exportación nativa de reportes en PDF mediante `FileProvider`, la matriz de riesgos y la línea de tiempo de hitos, los KPIs calculados a partir de los módulos de proyectos y gobernanza, y la selección de idioma por aplicación (i18n). Al cierre del Sprint, los flujos de Sign-In y Sign-Up se conectaron con el backend desplegado en Railway mediante Retrofit y tokens JWT.
+- **Aplicación multiplataforma en Flutter** ([MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter)), organizada con la misma división por bounded contexts. Se construyeron los flujos de splash, login, registro y recuperación de contraseña; el dashboard de inicio, el hub de proyectos, el detalle de proyecto, el tablero Kanban y el Roadmap; el hub de gobernanza con matriz de riesgos y línea de tiempo de hitos; el dashboard de analítica con exportación de reportes; y el perfil con preferencias, cambio de idioma (EN/ES) y cierre de sesión. En este Sprint, la aplicación Flutter trabaja con repositorios en memoria y datos de demostración; todavía no consume los Web Services.
+- **Landing Page** ([MDEPS-Team/MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page)): rediseño de la página con una vista 3D del portafolio, tema claro y oscuro, mejoras de accesibilidad (foco visible, *skip link*, `prefers-reduced-motion`) e imágenes optimizadas en WebP, integrado en `main` el 2026-11-09.
 
-| **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
-|:---------------|:-----------|:--------------|:-------------------|:------------------------|:------------------------|
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [a2595b0](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/a2595b03abdaa10db1275c95eb27fff84143451e) | feat(ass): implement AnalyticsViewModel to calculate real cross-module KPIs from PTO and GRO data | Sin cuerpo adicional. | 2026-11-07 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [296b277](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/296b2776187f55ac08039db7525a2035fc0bc960) | feat(gro): build interactive Risk Matrix UI with i18n, a11y and swipe-to-resolve gestures | Sin cuerpo adicional. | 2026-11-05 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [8a65627](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/8a65627cdab5a4ea78b0a8717152beb873cea214) | feat(gro): implement Room local database and offline-first repositories for risks and milestones | Sin cuerpo adicional. | 2026-11-05 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [9d3de76](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/9d3de76f5ffabfa467c671f57bcd886d0508e673) | feat(gro): implement GroViewModel, UDF state management and navigation for interactive B2B dashboards | Sin cuerpo adicional. | 2026-11-06 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [09ffd31](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/09ffd31ccce2cc412c1368926987546e2c107111) | feat(android): connect Sign-In and Sign-Up flows with Railway backend and fix JWT token settings | Sin cuerpo adicional. | 2026-11-10 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | main (historial integrado) | [b14932e](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/b14932e9c724ae52a9e2234076dacbd4145e54be) | Connection-backend-and-frontend | Sin cuerpo adicional. | 2026-11-11 |
-| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main (historial integrado) | [9dd42dd](https://github.com/MDEPS-Team/MDEPS-flutter/commit/9dd42dde61e315de25c1814ac42f3a58e77286ef) | feat(ass): add advanced analytics dashboard | Period chips, efficiency trend and health donut charts, KPI cards, budget and capacity breakdowns, risk drill-down and export sheet. | 2026-11-10 |
-| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main (historial integrado) | [4a6de8d](https://github.com/MDEPS-Team/MDEPS-flutter/commit/4a6de8db12eedc4414c244a62edc987bcbae32ad) | feat(ass): add analytics controller and report exporter | Period-scoped KPIs (efficiency, SPI/CPI, budget, health, capacity) aggregating PTO and GRO data, and the executive export builder. | 2026-11-10 |
-| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main (historial integrado) | [873f2da](https://github.com/MDEPS-Team/MDEPS-flutter/commit/873f2da91c639d2729871300cf2f7f47778c1f3c) | feat(gro): add governance hub, risk matrix and milestone timeline | Compliance hero, frameworks, bandwidth, optimization, budget and policy toggles, swipe-to-resolve risks and toggleable gate timeline. | 2026-11-10 |
-| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main (historial integrado) | [e89023b](https://github.com/MDEPS-Team/MDEPS-flutter/commit/e89023b005f5608d29de7470ede96a5f514728b4) | test: cover auth, navigation, profile and layout overflow | Registration validation, five-tab tour, language switch, profile modals and logout, project hub to kanban, and phone-width overflow smoke tests in light and dark themes. | 2026-11-10 |
-| [MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | main (historial integrado) | [a58b55f](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/a58b55f8971486baaf6da1176d2ab7f7576cceb9) | feat: rediseño "Observatorio" de la landing con orrery 3D | - Hero con vista 3D del portafolio en canvas (sin librerías): órbitas = avance,   luz = salud; arrastre, teclado, inclinación con scroll, chips y lectura. - Orrery narrativo en "Resultados" que se ordena con el scroll. - Carrusel 3D de módulos con tarjetas que giran (frente/reverso). - Asistente IA accesible (tabs con flechas, recorrido pausable), tablero   con valores que voltean y pronóstico a escala con fechas localizadas. - Sistema de tokens plate/paper, tema claro/oscuro sin destello, foco   visible, skip link, prefers-reduced-motion, objetivos táctiles de 44px. - Imágenes a WebP con dimensiones (5,8 MB -> 0,35 MB); sin 404 de i18n. - Registro rediseñado con validación accesible y plan preseleccionado. - Copy: precios reescritos para un PMO SaaS (borrador), enlaces muertos   eliminados, PRODUCT.md, DESIGN.md y brief de Impeccable. | 2026-11-05 |
+El backend no registró commits durante el Sprint 2; los Web Services implementados en el Sprint 1 se mantuvieron desplegados y fueron consumidos por la aplicación Android (ver 4.2.2.7).
 
-El backend consultado conserva como último commit ee8bf96 del
-2026-10-05. Sus servicios se utilizan como base previa; no se atribuyen
-nuevos commits del backend al intervalo documental del Sprint 2.
+A continuación se presentan los commits de implementación del Sprint 2 (del 2026-10-06 al 2026-11-11, sin contar merges) en cada repositorio.
 
+#### Aplicación Android (Kotlin)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | c3d46eb | First contribution to the Android project | — | 2026-10-09 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 6eb5773 | feat(iam): initialize DDD directory structure and core dependencies | — | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | f3ec7d3 | feat(iam): implement domain models and DataStore local storage | — | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | cd2432f | feat(iam): build LoginScreen UI with i18n and accessibility support | — | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 641e245 | feat(iam): integrate biometric authentication for autonomous learning requirement | — | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 2cc9ad1 | feat(iam): build ProfileScreen and implement device gallery access for avatar | — | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 4ac9f8f | feat(iam): implement ViewModels, RESTful API integration logic and restore navigation | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 00a8973 | feat(pto): initialize DDD directory structure and core dependencies for Room and CameraX | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | e6511f6 | feat(pto): implement domain models and Room local database for offline persistence | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 6e1ef46 | feat(pto): build Projects and Tasks UI with strict i18n and a11y compliance | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | bb976bd | feat(pto): implement native PDF generation and export via FileProvider for autonomous learning requirement | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 77bd8a6 | feat(pto): implement ViewModel, state management and navigation wiring for PTO module | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 1f3ce1d | feat(gro): initialize DDD structure and core domain models for Risks and Milestones | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 8a65627 | feat(gro): implement Room local database and offline-first repositories for risks and milestones | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 296b277 | feat(gro): build interactive Risk Matrix UI with i18n, a11y and swipe-to-resolve gestures | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | df5a488 | feat(gro): build custom interactive Milestone Timeline UI with dynamic graphics, i18n and a11y | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 9d3de76 | feat(gro): implement GroViewModel, UDF state management and navigation for interactive B2B dashboards | — | 2026-11-06 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 25e6856 | feat(integration): wire real project data to Home and centralize cross-module navigation in ProjectDetailScreen | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | eb3150b | feat(integration): persist profile avatar via DataStore and wire real metrics to Home dashboard | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | a2595b0 | feat(ass): implement AnalyticsViewModel to calculate real cross-module KPIs from PTO and GRO data | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | d0bd3cf | style(ui): inject fluid animations, material elevation and snackbar feedback for a premium B2B experience | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | e483460 | style(ui): Interface improvements | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 97ff52e | feat(i18n): implement dynamic per-app language selection in ProfileScreen | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/home-project-improvements | eda5b0b | feat(ui): improve home and project screens | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | d5bb95a | chore: ignore Kotlin compiler cache and remove error logs from repo | — | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fefbb98 | feat: add motion components and success animation. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 90b38e7 | feat: add roadmap screen and kanban shortcuts. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aa1f413 | feat: revamp home dashboard and implement Kanban board UI. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3ed7978 | feat: add registration and recovery view models. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3a18f9a | feat: expand auth contract for registration and reset. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | eeb274d | feat: add mock registration and reset auth flows. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f0b42f | chore: set GRO snackbar duration to long. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 4eeebb8 | feat: add multi-step authentication flows and splash screen UI. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f64d2b | feat: add Kanban view model and milestone digest. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fc8115c | feat: add Kanban task fields and Room database migration. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 99e9cbc | feat: add authentication flow and Kanban/Roadmap navigation routes. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 931534e | chore: add IAM and portfolio resource strings. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 2fad523 | chore: make gradlew executable. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aed96eb | refactor: move profile code from IAM to PM package. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 27d0be0 | refactor: move profile preferences to PM domain repository. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 9883f1d | chore: update app branding icons and brand mark. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 59a2dbb | feat: add IntelliJ Markdown preview settings. | Configure the project to use the experimental Compose Markdown preview panel in IntelliJ-based IDEs. | 2026-11-09 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/android-network-iam | 09ffd31 | feat(android): connect Sign-In and Sign-Up flows with Railway backend and fix JWT token settings | — | 2026-11-10 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/Connection-backend-and-frontend | b14932e | Connection-backend-and-frontend | — | 2026-11-10 |
+
+#### Aplicación multiplataforma (Flutter)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main | 1c28135 | chore: initialize flutter project base | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | e29cc93 | feat(core): setup DDD folder structure and main bottom navigation | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | 54f4bfe | feat(core): add governance tab to main navigation | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-iam-ui | c705d00 | feat(iam): build static ui for login and basic profile structure | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-pm-ui | a81a139 | feat(pm): implement modular static UI for profile management | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 0a668ce | build: add flutter_localizations and intl dependencies | Required for Spanish/English Material localizations and locale-aware date and number formatting. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 62d9e49 | feat(core): add Vantage design tokens and light/dark themes | VxPalette theme extension with the neutrals from the PMO mockups, brand accents and a Material 3 theme for the default and Dark Studio modes. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | eea62d8 | feat(core): add bilingual string catalog and lookup helpers | Generated EN/ES catalog mirroring the reference app resources, extra strings for Figma-only screens and context.tr/trPlural/trArray helpers. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 8e41329 | feat(core): add motion tokens and entrance animations | Shared easing curves and durations, press-scale feedback, staggered entrance and fade route honoring reduced-motion settings. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 538ac91 | feat(core): add shared card, pill and top bar widgets | VxCard, Pill, Avatar, Caption, VxProgress, IconBadge, Dot, ProfileButton, VxTopBar and snackbar helper used across bounded contexts. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 72e11c7 | feat(core): add buttons, choice chips and text fields | VxButton with loading state, VxChoiceChip, VxSegmented, VxTextField with password reveal and the shared input decoration. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 308efa9 | feat(core): add brand mark and animated success mark | Vector Vantage V logo and the ring-and-check celebration used on success screens. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 4883906 | feat(core): add derived controller base and UI message listener | ChangeNotifier base that recomputes state from repositories, one-shot UI messages and a snackbar listener with undo support. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 49b099d | feat(iam): add identity domain and in-memory auth repository | User, credentials, registration draft, password and email policies, plus a mock identity provider with simulated latency. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 58a6e13 | feat(iam): add session, registration and recovery controllers | Sign-in and biometric session handling, four-step registration validation and the email/code/new-password recovery flow with resend countdown. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | a219c15 | feat(iam): add shared auth flow components | Auth header, animated stepper, password strength meter, step intro, tiles and underlined links. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 5e8de3c | feat(iam): add splash and login screens | Animated brand splash and the login with corporate email, biometric prompt and SSO shortcuts. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | a955cb2 | feat(iam): add multi-step registration flow | Personal data, contact and access, professional profile, role selection and account-ready summary. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | a40934a | feat(iam): add password recovery flow | Email request, six-digit OTP input with shake on error, new password checklist and secure success log. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 58d5aca | feat(pto): add project and task domain with seeded repository | Project, task, status and priority models, initiative metadata helpers and an in-memory repository seeded with a demo portfolio. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | b74eb2a | feat(gro): add risk and milestone domain with seeded repositories | Risk severity/status, milestones, seed content keys and in-memory repositories aligned with the demo portfolio. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | bd6e353 | feat(pto): add portfolio and kanban controllers | Portfolio dashboard, milestone digest, project provisioning and task actions, plus the filtered kanban board with task creation. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | a47508d | feat(gro): add governance controllers and policy store | Project risk/milestone actions with undo and status sync, governance policies and the portfolio compliance hub with audit and optimization. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 4a6de8d | feat(ass): add analytics controller and report exporter | Period-scoped KPIs (efficiency, SPI/CPI, budget, health, capacity) aggregating PTO and GRO data, and the executive export builder. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | d04b324 | feat(pm): add profile domain, repository and controller | Operational preferences, in-memory profile store and portfolio-derived profile metrics with explicit save. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | e23699a | feat(core): add composition root, app settings and shell navigator | AppServices wires every bounded context, AppSettings holds language, theme and onboarding state, and ShellNavigator defines cross-context navigation. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 56c1506 | feat(gro): add GRO UI helpers and add-record dialogs | Severity colors and labels, localized seed titles, target date formatting and the register risk / schedule gate dialogs. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 355919e | feat(pto): add PTO UI helpers and kanban labels | Localized project, task and status labels, date formatting, kanban status/priority styling and priority badge. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | f8efafc | feat(pto): add home dashboard | Greeting, quick actions, priority risk alert, count-up KPI tiles, projects in focus and governance agenda. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 6cd3d40 | feat(pto): add projects hub | Portfolio KPIs, search, status filters, project cards with contextual actions and delete confirmation. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 736e43c | feat(pto): add project detail with evidence capture and report | Project summary, attention chips, task list with simulated evidence camera, quick actions sheet and shareable report preview. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 109586f | feat(pto): add create initiative screen | Provisioning form with identification, timeline, governance status, compliance switches and risk domain classification. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 05fb3c6 | feat(pto): add interactive kanban board | Swipeable status columns and compact view, sprint header and burndown, move with undo, create-task sheet and success dialog. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 4f98684 | feat(pto): add strategic roadmap | Quarter filter, roadmap velocity, task workload bar and expandable milestone arc with critical blockers. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 873f2da | feat(gro): add governance hub, risk matrix and milestone timeline | Compliance hero, frameworks, bandwidth, optimization, budget and policy toggles, swipe-to-resolve risks and toggleable gate timeline. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 9dd42dd | feat(ass): add advanced analytics dashboard | Period chips, efficiency trend and health donut charts, KPI cards, budget and capacity breakdowns, risk drill-down and export sheet. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 9494789 | feat(pm): rebuild profile screen with account and preference sheets | Profile hero, KPIs, account and security, PMO preferences, Dark Studio, language switch, access tier, avatar picker and logout confirmation. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 2b9ed44 | feat(core): wire auth gate and tabbed app shell | Splash/login/register/recovery gate, five-tab shell with nested navigation for full-screen flows and first-run onboarding. Removes the placeholder screens an... | 2026-11-10 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | e89023b | test: cover auth, navigation, profile and layout overflow | Registration validation, five-tab tour, language switch, profile modals and logout, project hub to kanban, and phone-width overflow smoke tests in light and... | 2026-11-10 |
+
+#### Landing Page
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [MDEPS-Team/MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | feat/landing-3d-redesign | a58b55f | feat: rediseño "Observatorio" de la landing con orrery 3D | - Hero con vista 3D del portafolio en canvas (sin librerías): órbitas = avance, luz = salud; arrastre, teclado, inclinación con scroll, chips y lectura. - Or... | 2026-11-05 |
+| [MDEPS-Team/MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | feat/landing-3d-redesign | 11cdae6 | chore: excluir artefactos locales de Playwright | — | 2026-11-05 |
+| [MDEPS-Team/MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | feat/landing-3d-redesign | 1079637 | chore: limpiar archivos de herramientas y ampliar README | - Elimina .idea, .impeccable, DESIGN.md y PRODUCT.md del repositorio. - README: añade tecnologías, sistema visual y flujo de trabajo. | 2026-11-05 |
+
+
+Las fechas de estas tablas corresponden a la fecha local registrada en main (hora de Lima).
+
+<a id="4225-testing-suite-evidence-for-sprint-review"></a>
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
 <a id="4-2-2-5-testing-suite-evidence-for-sprint-review"></a>
@@ -1442,6 +1923,22 @@ pruebas; se diferencia del resultado de una ejecución. Las pruebas de
 interfaz no sustituyen pruebas de integración del backend ni demuestran
 por sí solas la aceptación completa de US11–US13, US07 y US09.
 
+
+**Inventario de pruebas de widgets registrado en main**
+
+| Test ID | Test Type | Related User Story | Test | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| WT01 | Widget Test | US18 | `Muestra el splash y luego la pantalla de login` | Verifica que la aplicación muestre el splash con la versión y luego la pantalla de inicio de sesión. |
+| WT02 | Widget Test | US19 | `El registro valida los campos obligatorios` | Verifica que el registro muestre los errores de campos obligatorios y de fecha de nacimiento al intentar avanzar sin datos. |
+| WT03 | Widget Test | US03, US14 | `Login → onboarding → recorre las 5 pestañas` | Verifica el inicio de sesión, el onboarding y la navegación por las pestañas de inicio, proyectos, analítica, gobernanza y perfil. |
+| WT04 | Widget Test | — (requisito de i18n) | `El perfil cambia el idioma de toda la app a inglés` | Verifica que al seleccionar inglés en el perfil la interfaz cambie de idioma. |
+| WT05 | Widget Test | US05, US07 | `Recorre las pantallas secundarias sin desbordes (dark: false / true)` | Se parametriza en tema claro y oscuro; abre Roadmap, riesgos, hitos, creación de proyecto, Kanban y la hoja de nueva tarea, y verifica que se muestren sin desbordes. |
+| WT06 | Widget Test | US20, US21 | `Perfil: foto, editar cuenta y cerrar sesión con confirmación` | Verifica la actualización del avatar, la apertura de la edición de cuenta y el cierre de sesión con confirmación. |
+| WT07 | Widget Test | US03, US05 | `Abre el detalle de un proyecto y el kanban desde Proyectos` | Verifica la navegación desde el hub de proyectos hacia el detalle de proyecto y el tablero Kanban. |
+
+Este inventario describe pruebas del código; no acredita una ejecución nueva. Incluye historias del Sprint 3 del backlog actualizado.
+
+<a id="4226-execution-evidence-for-sprint-review"></a>
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
 <a id="4-2-2-6-execution-evidence-for-sprint-review"></a>
@@ -1461,32 +1958,99 @@ un archivo .txt. El exportador Flutter utiliza csv o summary y nombres
 .csv o .txt. Por ello, esta evidencia describe CSV y texto; no se
 presenta como generación de PDF o XLSX.
 
+
+**Landing Page publicada durante AV2**
+
+![Landing Page desplegada](assets/images/chapter-4/sprint-2/landing-deployed.png)
+
+La captura muestra el rediseño integrado durante AV2. La integración Android con la API se describe en el reporte de participación y los commits de 4.2.2.4.
+
+<a id="4227-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
-<a id="4-2-2-7-services-documentation-evidence-for-sprint-review"></a>
+En el Sprint 2 no se agregaron endpoints nuevos: la documentación OpenAPI de los 66 endpoints implementados en el Sprint 1 (sección 4.2.1.7) se mantuvo publicada en Railway, y el avance consistió en que la aplicación Android consumiera esos servicios. La siguiente tabla presenta los 37 endpoints que la aplicación Android invoca desde sus servicios Retrofit (`IamApiService`, `PtoApiService`, `AgendaApiService`, `GroApiService`, `AssApiService`, `PmApiService` y `SupportApiService`), con su documentación según la especificación desplegada.
 
-La API del backend disponible al corte conserva los servicios de
-Analytics y Reports incorporados antes del Sprint 2. Los siguientes
-contratos proceden de sus controladores, no de solicitudes ejecutadas
-durante esta revisión.
+**Documentación desplegada:** [https://mdeps-back-end-production-1d49.up.railway.app/swagger](https://mdeps-back-end-production-1d49.up.railway.app/swagger)
 
-| **Story** | **HTTP Method** | **Endpoint** | **Parameters** | **Request** | **Response documentado** |
-|:----------|:---------------|:-------------|:---------------|:------------|:-------------------------|
-| US11 | GET | /api/v1/analytics | Sin parámetros de entrada. | GET /api/v1/analytics | HTTP 200: colección de AnalyticsDashboardResource. |
-| US12 | GET | /api/v1/reports | Sin parámetros de entrada. | GET /api/v1/reports | HTTP 200: colección de ReportResource. |
+**Repositorio de Web Services:** [MDEPS-Team/MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End)
 
-GET /api/v1/reports consulta reportes existentes; la exportación móvil
-descrita en 4.2.2.6 es una operación distinta.
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| Analytics | Get all analytics dashboards | GET | `/api/v1/analytics` | — | 200 Analytics dashboards found. (`AnalyticsDashboardResource[]`) |
+| Authentication | Sign in | POST | `/api/v1/authentication/sign-in` | Body `SignInResource` | 200 The user was authenticated (`AuthenticatedUserResource`); 400 Invalid username or password |
+| Authentication | Sign-up | POST | `/api/v1/authentication/sign-up` | Body `SignUpResource` | 200 The user and profile were created successfully; 400 The sign-up data is invalid; 409 The username or email is already taken |
+| Boards | Get all boards | GET | `/api/v1/boards` | — | 200 OK |
+| ChatMessages | Get all chat messages | GET | `/api/v1/chat-messages` | — | 200 Messages found. (`ChatMessageResource[]`) |
+| ChatMessages | Create a chat message | POST | `/api/v1/chat-messages` | Body `CreateChatMessageResource` | 201 Message created. (`ChatMessageResource`); 400 Invalid message data. |
+| Chats | Get all chats | GET | `/api/v1/chats` | — | 200 Chats found. (`ChatResource[]`) |
+| Chats | Create a chat | POST | `/api/v1/chats` | Body `CreateChatResource` | 201 Chat created. (`ChatResource`); 400 Invalid chat data. |
+| CollaborationTasks | Get dashboard or collaboration tasks | GET | `/api/v1/tasks` | `boardId` (consulta), `scope` (consulta) | 200 OK |
+| CollaborationTasks | Create a collaboration task | POST | `/api/v1/tasks` | Body `CreateCollaborationTaskResource` | 200 OK |
+| CollaborationTasks | Update a collaboration task | PUT | `/api/v1/tasks/{id}` | `id` (ruta), Body `UpdateCollaborationTaskResource` | 200 OK |
+| CollaborationTasks | Delete a collaboration task | DELETE | `/api/v1/tasks/{id}` | `id` (ruta) | 200 OK |
+| ComplianceMetrics | Get compliance metrics | GET | `/api/v1/compliance-metrics` | — | 200 Compliance metrics found. (`ComplianceMetricsResource[]`) |
+| Meetings | Get all meetings | GET | `/api/v1/meetings` | — | 200 Meetings found. (`MeetingResource[]`) |
+| Meetings | Create a meeting | POST | `/api/v1/meetings` | Body `CreateMeetingResource` | 201 Meeting created. (`MeetingResource`); 400 Invalid meeting data. |
+| Profiles | Get a profile by id | GET | `/api/v1/profiles/{id}` | `id` (ruta) | 200 The profile was found. (`ProfileResource`); 404 The profile does not exist. |
+| Profiles | Update a profile | PATCH | `/api/v1/profiles/{id}` | `id` (ruta), Body `UpdateProfileResource` | 200 The profile was updated. (`ProfileResource`); 400 The profile data is invalid.; 404 The profile does not exist.; 409 The email is already registered. |
+| Profiles | Get a profile by email | GET | `/api/v1/profiles` | `email` (consulta) | 200 The profile was found. (`ProfileResource`); 400 The email query parameter is missing.; 404 The profile does not exist. |
+| Projects | Get all projects | GET | `/api/v1/projects` | — | 200 Projects found. (`ProjectResource[]`) |
+| Projects | Create a project | POST | `/api/v1/projects` | Body `CreateProjectResource` | 201 Project created. (`ProjectResource`); 400 Invalid project data. |
+| Projects | Get a project by id | GET | `/api/v1/projects/{id}` | `id` (ruta) | 200 Project found. (`ProjectResource`); 404 Project not found. |
+| Projects | Update a project | PUT | `/api/v1/projects/{id}` | `id` (ruta), Body `UpdateProjectResource` | 200 Project updated. (`ProjectResource`); 400 Invalid project data.; 404 Project not found. |
+| Reports | Get all executive project reports | GET | `/api/v1/reports` | — | 200 Reports found. (`ReportResource[]`) |
+| ResourcePlanning | Get all resource planning dashboards | GET | `/api/v1/resource-planning` | — | 200 Resource planning dashboards found. (`ResourcePlanningDashboardResource[]`) |
+| RiskMatrix | Get risk matrices | GET | `/api/v1/risk-matrix` | — | 200 Risk matrices found. (`RiskMatrixResource[]`) |
+| Risks | Get all risks | GET | `/api/v1/risks` | — | 200 Risks found. (`RiskResource[]`) |
+| Stats | Get stats by user id or list all portfolio stats | GET | `/api/v1/stats` | `userId` (consulta) | 200 Stats found. |
+| SupportTickets | Get all support tickets | GET | `/api/v1/support-tickets` | — | 200 Support tickets found. (`SupportTicketResource[]`) |
+| SupportTickets | Create a support ticket | POST | `/api/v1/support-tickets` | Body `CreateSupportTicketResource` | 201 Support ticket created. (`SupportTicketResource`); 400 Invalid support ticket data. |
+| SupportTickets | Update a support ticket | PUT | `/api/v1/support-tickets/{id}` | `id` (ruta), Body `UpdateSupportTicketResource` | 200 Support ticket updated. (`SupportTicketResource`); 400 Invalid support ticket data.; 404 Support ticket not found. |
+| Users | Get profile by user id | GET | `/api/v1/users/{id}` | `id` (ruta) | 200 The profile was found. (`ProfileResource`); 404 The profile does not exist. |
+| Users | Update profile or password by user id | PATCH | `/api/v1/users/{id}` | `id` (ruta), Body `FrontPatchUserResource` | 200 The profile was updated. (`ProfileResource`) |
+| UserSchedules | Operación de UserSchedules | POST | `/api/v1/user-schedules` | Body `CreateScheduleResource` | 200 OK (`ScheduleResource`) |
+| UserSchedules | Operación de UserSchedules | GET | `/api/v1/user-schedules/user/{userId}` | `userId` (ruta) | 200 OK (`ScheduleResource[]`) |
+| UserSchedules | Operación de UserSchedules | GET | `/api/v1/user-schedules/user/{userId}/range` | `userId` (ruta), `startDate` (consulta), `endDate` (consulta) | 200 OK (`ScheduleResource[]`) |
+| UserSettings | Get user settings | GET | `/api/v1/user-settings` | — | 200 User settings found. (`UserSettingsResource`); 404 User settings not found. |
+| UserSettings | Update user settings | PUT | `/api/v1/user-settings` | Body `UpdateUserSettingsResource` | 200 User settings updated. (`UserSettingsResource`); 404 User settings not found. |
 
-**Repositorio:** [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End).
+**Ejemplo de interacción con datos de muestra:** `GET /api/v1/risks` (US07 - Registrar y realizar seguimiento de riesgos), ejecutado desde la documentación desplegada el 2026-11-11, retorna `200 OK` con la lista de riesgos registrados. Cada elemento incluye su identificador, descripción, severidad, probabilidad, impacto, estado y segmento:
 
-**Commit de origen de los servicios:**
-[062e857](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/062e857),
-2026-10-04 (UTC), feat: backend migration.
+```json
+{
+  "id": 1,
+  "riskId": "R-01",
+  "description": "Cloud API Vulnerability detected in Segment B staging environments. Unauthorized access potential via deprecated OAuth endpoint.",
+  "severity": "CRITICAL",
+  "likelihood": "POSSIBLE",
+  "impact": "HIGH",
+  "status": "open",
+  "daysOpen": 12,
+  "hasActionPlan": true,
+  "segment": "Segment B"
+}
+```
 
-**Swagger registrado en las evidencias del informe:**
-https://mdeps-back-end-production.up.railway.app/swagger
+![Documentación Swagger desplegada en Railway](assets/images/chapter-4/sprint-2/swagger-overview.png)
 
+*Figura. Documentación OpenAPI de Vantage PMO API desplegada en Railway.*
+
+![Ejecución de GET /api/v1/risks desde Swagger](assets/images/chapter-4/sprint-2/swagger-get-risks.png)
+
+*Figura. Ejecución de `GET /api/v1/risks` desde Swagger con respuesta 200 y datos de muestra.*
+
+Los commits del Sprint 2 relacionados con el consumo de los servicios documentados son:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 4ac9f8f | feat(iam): implement ViewModels, RESTful API integration logic and restore navigation | — | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/android-network-iam | 09ffd31 | feat(android): connect Sign-In and Sign-Up flows with Railway backend and fix JWT token settings | — | 2026-11-10 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/Connection-backend-and-frontend | b14932e | Connection-backend-and-frontend | — | 2026-11-10 |
+
+
+GET /api/v1/reports consulta reportes existentes; la exportación móvil de 4.2.2.6 es una operación distinta. Los códigos de las tablas son los declarados en OpenAPI; la captura acredita específicamente GET /api/v1/risks.
+
+<a id="4228-software-deployment-evidence-for-sprint-review"></a>
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
 <a id="4-2-2-8-software-deployment-evidence-for-sprint-review"></a>
@@ -1518,6 +2082,14 @@ plataforma queda identificada por esta declaración, que no especifica
 el servicio concreto de Firebase ni el mecanismo de distribución de APK.
 
 
+
+**Publicación registrada en las evidencias de main**
+
+Landing Page: https://mdeps-team.github.io/MDEPS-Landing-page/.
+Swagger: https://mdeps-back-end-production-1d49.up.railway.app/swagger.
+La captura de GET /api/v1/risks registra HTTP 200 con fecha de servidor 2026-11-11. Firebase App Distribution se considera dentro de la entrega final TB2.
+
+<a id="4229-team-collaboration-insights-during-sprint"></a>
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
 <a id="4-2-2-9-team-collaboration-insights-during-sprint"></a>
@@ -1594,13 +2166,43 @@ y [Backend](https://github.com/MDEPS-Team/MDEPS-Back-End/commits/main).
 
 ------------------------------------------------------------------------
 
+
+**Recuento complementario sin merges y participación en el informe**
+
+La tabla de main excluye merges y utiliza las cuentas allí identificadas. Su alcance difiere del recuento previo con merges y cuentas separadas; ambos recuentos no se suman.
+
+| Repositorio | Fuentes Alvarez, Angiela Stephany | Guillen Giraldo, Mike Dylan | Mendoza Machoa, Lionel Snayder | Pacheco Lavado, Rafael Agustin | Quiliano Motta, Kirk Douglas |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| MDEPS-Front-End (Android) | 0 | 17 | 27 | 0 | 0 |
+| MDEPS-flutter | 0 | 34 | 5 | 0 | 0 |
+| MDEPS-Landing-page | 0 | 3 | 0 | 0 | 0 |
+| MDEPS-Back-End | 0 | 0 | 0 | 0 | 0 |
+| MDEPS-report | 9 | 9 | 0 | 1 | 2 |
+
+![Contribuciones en el repositorio del informe](assets/images/insights/av2-report-contributors.png)
+
+*Figura. Contribuciones por integrante en el repositorio del informe (GitHub Insights).*
+
+Como referencia acumulada, la siguiente tabla resume los commits registrados por cada integrante desde el inicio del proyecto (primer commit del 2026-09-02) hasta el 2026-11-11, considerando todas las ramas y sin contar merges:
+
+| Repositorio | Fuentes Alvarez, Angiela Stephany | Guillen Giraldo, Mike Dylan | Mendoza Machoa, Lionel Snayder | Pacheco Lavado, Rafael Agustin | Quiliano Motta, Kirk Douglas |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| MDEPS-Front-End (Android) | 0 | 17 | 27 | 0 | 1 |
+| MDEPS-flutter | 0 | 34 | 5 | 0 | 0 |
+| MDEPS-Landing-page | 0 | 3 | 2 | 1 | 1 |
+| MDEPS-Back-End | 0 | 0 | 1 | 1 | 1 |
+| MDEPS-report | 28 | 99 | 29 | 3 | 10 |
+| **Total** | **28** | **153** | **64** | **5** | **13** |
+
+<a id="423-sprint-3"></a>
 ### 4.2.3. Sprint 3 — TB2
 
 <a id="4-2-3-sprint-3"></a>
 
 El tercer sprint corresponde a la preparación de la entrega final TB2.
-Su alcance conserva las cinco historias asignadas en el Product Backlog:
-US08, US14, US06, US10 y US15, con un total de **26 Story Points**.
+Su alcance conserva las once historias del Product Backlog actualizado:
+US08, US14, US06, US10, US19, US18, US15, US20, US21, TS02 y TS03,
+con un total de **43 Story Points**.
 El propósito es integrar la gestión de capacidad, el acceso móvil a
 proyectos, la comunicación de bloqueos, la captura de evidencias y el
 control de acceso por roles dentro de una experiencia consistente.
@@ -1611,6 +2213,7 @@ main mantiene las versiones descritas en AV2; por ello, los componentes
 reutilizados se identifican como base técnica y no como nuevos avances
 producidos durante el Sprint 3.
 
+<a id="4231-sprint-planning-3"></a>
 #### 4.2.3.1. Sprint Planning 3
 
 <a id="4-2-3-1-sprint-planning-3"></a>
@@ -1627,15 +2230,19 @@ utilizado para AV2. La capacidad se alinea con las historias del backlog.
 | **Attendees (to planning meeting)** | Participantes previstos: Fuentes Alvarez, Angiela Stephany; Guillen Giraldo, Mike Dylan; Mendoza Machoa, Lionel Snayder; Pacheco Lavado, Rafael Agustin; Quiliano Motta, Kirk Douglas. |
 | **Sprint 2 Review Summary** | AV2 reúne interfaces Android y Flutter, navegación, persistencia e integración Android con la API. El reporte de participación registra despliegue en Railway y Firebase. El código consultado distingue exportación CSV/texto de PDF y cámara Android de cámara simulada Flutter. Las evidencias del Sprint 2 se presentan en 4.2.2. |
 | **Sprint 2 Retrospective Summary** | La revisión documental identifica como oportunidades conservar trazabilidad entre historias, plataformas y versiones; separar pruebas definidas de pruebas ejecutadas; y vincular cada evidencia a su resultado y fecha. Estas conclusiones orientan la preparación final y no representan una transcripción de una ceremonia. |
-| **Sprint 3 Goal** | Permitir que el Project Manager consulte proyectos desde el móvil y gestione la capacidad de sus recursos, mientras los miembros comunican bloqueos y adjuntan evidencias y el administrador controla el acceso por roles. El cumplimiento se evaluará mediante las historias aceptadas respecto de las cinco comprometidas, considerando los dos escenarios de aceptación de cada historia. |
-| **Sprint 3 Velocity** | 26 Story Points como capacidad de referencia para el alcance seleccionado. |
-| **Sum of Story Points** | 26 Story Points: US08 (8), US14 (5), US06 (3), US10 (5), US15 (5). |
+| **Sprint 3 Goal** | Permitir que el Project Manager consulte proyectos desde el móvil y gestione la capacidad de sus recursos, mientras los miembros comunican bloqueos y adjuntan evidencias y el administrador controla el acceso por roles. El cumplimiento se evaluará mediante las historias aceptadas respecto de las once historias comprometidas, usando los criterios de aceptación de 2.4.1. |
+| **Sprint 3 Velocity** | 43 Story Points como capacidad de referencia del backlog actualizado. |
+| **Sum of Story Points** | 43 Story Points: US08 (8), US14 (5), US06 (3), US10 (5), US19 (5), US18 (3), US15 (5), US20 (2), US21 (1), TS02 (3), TS03 (3). |
 
 El plan prioriza las dependencias entre consulta de proyectos, tareas y
 evidencias. La comprobación de permisos atraviesa esos recorridos;
 la asignación de recursos debe evaluar tanto disponibilidad como
 sobrecarga y la consulta móvil debe contrastar información local y remota.
 
+
+El compromiso comprende además acceso, recuperación, registro, perfil y cierre de sesión (US18–US21), persistencia local y notificaciones externas (TS02 y TS03).
+
+<a id="4232-aspect-leaders-and-collaborators"></a>
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
 <a id="4-2-3-2-aspect-leaders-and-collaborators"></a>
@@ -1659,6 +2266,7 @@ La propuesta mantiene la participación compartida en integración y
 validación, mientras asigna un referente por aspecto. Su ejecución debe
 relacionarse con las tareas y contribuciones documentadas del sprint.
 
+<a id="4233-sprint-backlog-3"></a>
 #### 4.2.3.3. Sprint Backlog 3
 
 <a id="4-2-3-3-sprint-backlog-3"></a>
@@ -1667,14 +2275,19 @@ El Sprint Backlog conserva los identificadores, prioridades y puntos de
 la sección 2.4.3. El tablero del proyecto es
 [Trello — Aplicaciones Móviles](https://trello.com/b/Gzag7ZlN/aplicaciones-moviles).
 
-| **Story ID** | **Title** | **Priority** | **Epic** | **Story Points** |
-|:-------------|:----------|:------------:|:--------:|:----------------:|
-| US08 | Asignar recursos considerando su capacidad | Alta | EP04 | 8 |
-| US14 | Consultar información de proyectos desde un dispositivo móvil | Alta | EP07 | 5 |
-| US06 | Comunicar bloqueos y observaciones de una tarea | Media | EP02 | 3 |
-| US10 | Registrar evidencia utilizando un recurso del dispositivo | Media | EP05 | 5 |
-| US15 | Gestionar roles y permisos | Media | EP08 | 5 |
-| **Total** | | | | **26** |
+| # Orden | Story ID | Título | Prioridad | Story Points | Sprint |
+|:--------:|:---------|:-------|:---------:|:------------:|:-------:|
+| 20 | US08 | Asignar recursos considerando su capacidad | Alta | 8 | Sprint 3 |
+| 21 | US14 | Consultar información de proyectos desde un dispositivo móvil | Alta | 5 | Sprint 3 |
+| 22 | US06 | Comunicar bloqueos y observaciones de una tarea | Media | 3 | Sprint 3 |
+| 23 | US10 | Registrar evidencia utilizando un recurso del dispositivo | Media | 5 | Sprint 3 |
+| 24 | US19 | Crear una cuenta en Vantage PMO | Media | 5 | Sprint 3 |
+| 25 | US18 | Acceder a la cuenta y recuperar la contraseña | Media | 3 | Sprint 3 |
+| 26 | US15 | Gestionar roles y permisos | Media | 5 | Sprint 3 |
+| 27 | US20 | Actualizar la información del perfil | Media | 2 | Sprint 3 |
+| 28 | US21 | Cerrar la sesión de forma segura | Media | 1 | Sprint 3 |
+| 29 | TS02 | Implementar almacenamiento local en la aplicación móvil | Alta | 3 | Sprint 3 |
+| 30 | TS03 | Integrar un servicio externo de notificaciones móviles | Media | 3 | Sprint 3 |
 
 **Descomposición técnica del trabajo**
 
@@ -1695,6 +2308,127 @@ La tabla descompone los escenarios existentes de 2.4.1 en trabajo técnico;
 no atribuye identificadores, horas o estados de tarjetas de Trello a
 actividades que no figuran en las fuentes consultadas.
 
+
+**Registro de tareas de ingeniería incorporado en main**
+
+<table border="1" cellspacing="0" cellpadding="5">
+  <tr>
+    <th>Sprint #</th>
+    <th colspan="7">Sprint 03</th>
+  </tr>
+  <tr>
+    <th colspan="2">User Story</th>
+    <th colspan="2">Work-item / Task</th>
+    <th colspan="4"></th>
+  </tr>
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Description</th>
+    <th>Estimation (hours)</th>
+    <th>Assigned To</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>US08</td>
+    <td>Asignar recursos considerando su capacidad</td>
+    <td>T032</td>
+    <td>Diseño del módulo de recursos</td>
+    <td>Definir la estructura para registrar recursos y visualizar su disponibilidad y capacidad dentro de los proyectos.</td>
+    <td>4 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T033</td>
+    <td>Implementación de asignación de recursos</td>
+    <td>Desarrollar las funcionalidades para asignar recursos considerando su disponibilidad y capacidad.</td>
+    <td>10 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US14</td>
+    <td>Consultar información de proyectos desde un dispositivo móvil</td>
+    <td>T034</td>
+    <td>Diseño de interfaz móvil</td>
+    <td>Diseñar la interfaz que permita consultar información de los proyectos desde dispositivos móviles.</td>
+    <td>4 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T035</td>
+    <td>Implementación de acceso móvil</td>
+    <td>Desarrollar la funcionalidad para consultar la información de los proyectos mediante dispositivos móviles.</td>
+    <td>8 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US06</td>
+    <td>Comunicar bloqueos y observaciones de una tarea</td>
+    <td>T036</td>
+    <td>Diseño de registro de bloqueos</td>
+    <td>Definir los campos y componentes necesarios para registrar bloqueos y observaciones asociados a las tareas.</td>
+    <td>3 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T037</td>
+    <td>Implementación de comentarios y bloqueos</td>
+    <td>Desarrollar las funcionalidades para registrar y consultar bloqueos y observaciones relacionadas con las tareas.</td>
+    <td>6 h</td>
+    <td>Fuentes Alvarez, Angiela Stephany</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US10</td>
+    <td>Registrar evidencia utilizando un recurso del dispositivo</td>
+    <td>T038</td>
+    <td>Diseño de captura de evidencias</td>
+    <td>Definir el flujo de interacción para capturar y adjuntar evidencias utilizando recursos disponibles en el dispositivo.</td>
+    <td>4 h</td>
+    <td>Guillen Giraldo, Mike Dylan</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T039</td>
+    <td>Implementación de registro de evidencias</td>
+    <td>Desarrollar la funcionalidad para registrar y asociar evidencias a las actividades de los proyectos.</td>
+    <td>8 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td>US15</td>
+    <td>Gestionar roles y permisos</td>
+    <td>T040</td>
+    <td>Diseño de roles y permisos</td>
+    <td>Definir los roles de usuario y los permisos correspondientes para controlar el acceso a las funcionalidades del sistema.</td>
+    <td>4 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Por confirmar</td>
+  </tr>
+  <tr>
+    <td></td><td></td>
+    <td>T041</td>
+    <td>Implementación de control de acceso</td>
+    <td>Desarrollar las reglas de autorización y asignación de permisos de acuerdo con los roles definidos.</td>
+    <td>10 h</td>
+    <td>Quiliano Motta, Kirk Douglas</td>
+    <td>Por confirmar</td>
+  </tr>
+</table>
+
+<a id="4234-development-evidence-for-sprint-review"></a>
 #### 4.2.3.4. Development Evidence for Sprint Review
 
 <a id="4-2-3-4-development-evidence-for-sprint-review"></a>
@@ -1725,12 +2459,12 @@ Estos elementos permiten delimitar el trabajo de integración y las
 comprobaciones de aceptación sin presentar la base de AV2 como un
 incremento nuevo del Sprint 3.
 
+<a id="4235-testing-suite-evidence-for-sprint-review"></a>
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 <a id="4-2-3-5-testing-suite-evidence-for-sprint-review"></a>
 
-La validación se deriva de los criterios de aceptación de las cinco
-historias. La siguiente tabla especifica los resultados esperados;
+La validación se deriva de los criterios de aceptación del backlog actualizado. La siguiente tabla especifica los resultados esperados;
 no representa resultados de pruebas ejecutadas.
 
 | **Story** | **Comprobación funcional o de integración** | **Resultado esperado** |
@@ -1745,6 +2479,17 @@ no representa resultados de pruebas ejecutadas.
 | US10 | Intentar capturar sin autorización del recurso. | No realizar la captura ni alterar los datos existentes. |
 | US15 | Asignar un rol válido a un usuario registrado. | Registrar el rol y los permisos asociados. |
 | US15 | Ejecutar una operación sin permiso. | Rechazar la operación y conservar el recurso protegido. |
+
+**Comprobaciones adicionales del backlog actualizado**
+
+| Historia | Comprobación |
+|:---------|:-------------|
+| US18 | Acceso y recuperación de contraseña. |
+| US19 | Registro y rechazo de datos inválidos según 2.4.1. |
+| US20 | Actualización de perfil y recuperación de datos guardados. |
+| US21 | Cierre de sesión y finalización del acceso autenticado. |
+| TS02 | Recuperación de información local entre sesiones. |
+| TS03 | Envío externo y manejo de errores sin alterar datos del proyecto. |
 
 **Especificaciones de aceptación Gherkin**
 
@@ -1790,6 +2535,7 @@ registro, perfil e interfaz; no se atribuye a ella una nueva ejecución ni
 la cobertura integral de los escenarios anteriores. Las pruebas de
 Analytics de 4.2.1.5 se mantienen vinculadas a US11.
 
+<a id="4236-execution-evidence-for-sprint-review"></a>
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
 <a id="4-2-3-6-execution-evidence-for-sprint-review"></a>
@@ -1811,6 +2557,7 @@ una URI local. Este mecanismo debe distinguirse de la carga de evidencia
 a un servidor o su conservación permanente entre dispositivos. La
 validación de cada plataforma debe respetar estas diferencias.
 
+<a id="4237-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 <a id="4-2-3-7-services-documentation-evidence-for-sprint-review"></a>
@@ -1850,6 +2597,7 @@ incorporada en 062e857, no a un commit nuevo del Sprint 3.
 **Swagger registrado en las evidencias previas:**
 https://mdeps-back-end-production.up.railway.app/swagger
 
+<a id="4238-software-deployment-evidence-for-sprint-review"></a>
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 <a id="4-2-3-8-software-deployment-evidence-for-sprint-review"></a>
@@ -1872,6 +2620,7 @@ Firebase App Distribution. La preparación del contenedor, un merge de
 código o una compilación local son registros distintos de la publicación
 y distribución final de las aplicaciones.
 
+<a id="4239-team-collaboration-insights-during-sprint"></a>
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
 <a id="4-2-3-9-team-collaboration-insights-during-sprint"></a>
