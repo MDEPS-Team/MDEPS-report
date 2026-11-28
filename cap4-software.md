@@ -74,7 +74,7 @@ Se utilizará el estándar de **Conventional Commits** para la redacción de los
 
 ### 4.1.3. Source Code Style Guide & Conventions
 
-`<a id="5-1-3-source-code-style-guide-conventions">`{=html}`</a>`{=html}
+<a id="5-1-3-source-code-style-guide-conventions"></a>
 
 El código desarrollado por los miembros del equipo debe estar redactado
 en inglés, incluyendo nombres de variables, funciones, clases, métodos,
@@ -455,7 +455,7 @@ Feature: Project Registration
 
 ### 4.1.4. Software Deployment Configuration
 
-`<a id="5-1-4-software-deployment-configuration">`{=html}`</a>`{=html}
+<a id="5-1-4-software-deployment-configuration"></a>
 
 La solución Vantage PMO está compuesta por una Landing Page, una API
 REST con su base de datos y dos clientes móviles: una aplicación nativa
@@ -490,9 +490,10 @@ directorio de salida generado por dicho proceso.
 #### **Backend and RESTful API Deployment**
 
 La API REST se encuentra desplegada en **Railway**, utilizando el
-repositorio `MDEPS-Back-End` y un `Dockerfile` ubicado en la raíz del
-proyecto para construir el entorno de ejecución basado en **ASP.NET Core
-/ .NET 10**.
+repositorio `MDEPS-Back-End` y el archivo
+`vantagePMO-platform/Dockerfile` para construir el entorno de ejecución
+basado en **ASP.NET Core / .NET 10**. El contexto de construcción es la
+raíz del repositorio, de acuerdo con las rutas COPY del archivo.
 
 El proceso de despliegue contempla:
 
@@ -1902,3 +1903,267 @@ los criterios de aceptación y las contribuciones registradas del equipo.
 [Android](https://github.com/MDEPS-Team/MDEPS-Front-End/commits/main),
 [Flutter](https://github.com/MDEPS-Team/MDEPS-flutter/commits/main) y
 [Landing Page](https://github.com/MDEPS-Team/MDEPS-Landing-page/commits/main).
+
+------------------------------------------------------------------------
+
+## 4.3. Validation Interviews
+
+<a id="4-3-validation-interviews"></a>
+
+La validación de Vantage PMO se diseña para observar cómo los usuarios
+de los segmentos objetivo comprenden la propuesta de valor y realizan
+tareas con la Landing Page y las aplicaciones móviles. Su propósito es
+contrastar la experiencia del producto con los problemas de dispersión
+de información, seguimiento de proyectos y consolidación de reportes
+identificados durante la investigación.
+
+El diseño considera los segmentos definidos en 1.3 y estudiados en el
+Capítulo II: **líderes y jefes de gestión de proyectos** y **empresas
+medianas y grandes con múltiples portafolios**, representadas en las
+sesiones por profesionales que participan en su gestión o supervisión.
+Las entrevistas de 2.2 exploran necesidades y prácticas actuales; las
+sesiones de esta sección se orientan a la interacción con el producto.
+
+### 4.3.1. Diseño de Entrevistas
+
+<a id="4-3-1-diseno-de-entrevistas"></a>
+
+**Objetivos de validación**
+
+El protocolo busca evaluar la comprensión de la propuesta de valor,
+la facilidad para encontrar información relevante y la capacidad de
+completar los recorridos principales. También considera mensajes de
+confirmación y error, recuperación ante dificultades, accesibilidad,
+consistencia entre plataformas y utilidad percibida para el trabajo real.
+
+La evaluación utiliza tareas observables y preguntas abiertas. Las
+respuestas no se interpretarán como demostración de reducción de tiempos,
+productividad o ahorro económico si la sesión no contiene una medición
+que permita contrastar esas hipótesis.
+
+**Participantes y productos**
+
+Se prevé realizar **entre 3 y 5 entrevistas por segmento**, conforme al
+enunciado, para un total de 6 a 10 registros. Cada participante se
+vinculará al segmento por sus responsabilidades y experiencia, no solo
+por su cargo. Para el segundo segmento se consultará a representantes
+que puedan describir las necesidades de una organización con varios
+proyectos o portafolios.
+
+Las sesiones incluirán la Landing Page y la experiencia móvil disponible
+para el segmento. El registro identificará si la interacción corresponde
+a Android nativo o Flutter, la versión instalada y el dispositivo
+utilizado. Cuando se evalúen ambas aplicaciones, se registrarán sus
+resultados por separado y se identificará el orden de uso.
+
+**Preparación de la sesión**
+
+El moderador explicará el propósito académico y solicitará autorización
+para grabar y utilizar la información acordada en el informe. Se
+utilizarán cuentas y datos de prueba autorizados, evitando exponer
+credenciales o información empresarial reservada. Antes de comenzar,
+se identificará la versión del producto, conectividad y disponibilidad
+de las funciones que se van a evaluar.
+
+Una interfaz de diseño o una simulación se identificará como tal. Por
+ejemplo, la cámara simulada de Flutter descrita en 4.2.3 no se utilizará
+como demostración de captura desde el dispositivo físico. El alcance de
+la sesión debe corresponder a la versión que utiliza el participante.
+
+**Preguntas de presentación y contexto**
+
+- ¿Cuál es su nombre, apellido, edad y distrito de residencia, según los
+  datos que autorice registrar para esta evaluación?
+- ¿Cuál es su función y qué responsabilidades tiene sobre los proyectos?
+- ¿Qué información necesita consultar para conocer el estado de su trabajo?
+- ¿Qué herramientas utiliza para coordinar, consultar avances o reportar?
+- ¿En qué situaciones necesita acceder a esa información desde el móvil?
+
+**Tareas comunes de la Landing Page**
+
+Las consignas se presentan sin indicar el botón o la ruta exacta para
+resolverlas, de modo que permitan observar la comprensión y navegación.
+
+| **Consigna** | **Aspecto a observar** | **Trazabilidad** |
+|:-------------|:-----------------------|:----------------|
+| Explique con sus palabras qué ofrece Vantage PMO y a quién está dirigido. | Comprensión de propuesta de valor, segmentos y beneficios. | US16. |
+| Localice la información que usaría para decidir si la solución responde a su organización. | Claridad de contenido, etiquetas y acceso a información relevante. | US16 y necesidades del Capítulo II. |
+| Encuentre cómo solicitar información adicional al equipo. | Visibilidad y funcionamiento del canal de contacto. | US17. |
+| Acceda a la experiencia del producto desde la landing. | Comprensión del llamado a la acción y continuidad del recorrido. | Acceso complementario UG-01 y UG-02. |
+| Cambie el idioma y revise nuevamente una sección. | Localización del control y consistencia del contenido traducido. | Requisito transversal de internacionalización. |
+
+**Segmento 1 — Líderes y jefes de gestión de proyectos**
+
+| **Consigna de interacción móvil** | **Aspecto a observar** | **User Flow / User Story** |
+|:---------------------------------|:-----------------------|:---------------------------|
+| Consulte el estado de los proyectos e identifique uno que requiera atención. | Comprensión del dashboard, indicadores y relación con el detalle. | UG-03; US03 y US14. |
+| Registre un proyecto utilizando los datos de prueba de la sesión. | Reconocimiento de campos, validaciones y confirmación del registro. | UG-04; US01. |
+| Cree y asigne una tarea y consulte su estado en el tablero. | Comprensión del Kanban, responsables y retroalimentación. | UG-05; US04 y US05. |
+| Consulte un indicador y obtenga un reporte con las opciones disponibles. | Comprensión de KPIs, filtros y formato efectivamente generado. | UG-06; US11 y US12. |
+| Revise una alerta o riesgo e identifique la acción que tomaría. | Interpretación de prioridad, causa y alternativas de atención. | UG-07; US07 y US13. |
+
+Preguntas posteriores para este segmento:
+
+- ¿Qué información le ayudó a reconocer el estado del proyecto?
+- ¿En qué paso tuvo dudas o necesitó ayuda? ¿Qué esperaba encontrar?
+- ¿Cómo usaría estos indicadores y reportes en su trabajo actual?
+- ¿Qué necesitaría para confiar en la actualización de la información?
+- ¿Qué parte del recorrido cambiaría primero y por qué?
+
+**Segmento 2 — Empresas con múltiples portafolios**
+
+La sesión se dirige a profesionales que representan la perspectiva
+organizacional: comparación de proyectos, disponibilidad de información,
+coordinación y control de acceso.
+
+| **Consigna de interacción móvil** | **Aspecto a observar** | **User Flow / User Story** |
+|:---------------------------------|:-----------------------|:---------------------------|
+| Obtenga una visión general del portafolio y seleccione un proyecto para revisarlo. | Jerarquía de información, orientación y consulta del detalle. | UG-03; US03 y US14. |
+| Compare los indicadores disponibles y obtenga información para una revisión ejecutiva. | Comprensión de métricas y utilidad del reporte. | UG-06; US11 y US12. |
+| Revise una alerta y explique qué decisión comunicaría al equipo. | Claridad del impacto y de las acciones disponibles. | UG-07; US07 y US13. |
+| Revise la disponibilidad de un recurso y evalúe una asignación. | Comprensión de capacidad y sobrecarga. | US08. |
+| Consulte las opciones de rol y pruebe una operación con una cuenta autorizada y otra sin el permiso correspondiente. | Comprensión del acceso y respuesta ante una operación no autorizada. | US15. |
+
+Preguntas posteriores para este segmento:
+
+- ¿Qué información utilizaría para comparar proyectos y priorizar decisiones?
+- ¿Qué datos faltan para que esta vista sea útil para su organización?
+- ¿Cómo se relacionaría el producto con las herramientas que ya utilizan?
+- ¿Qué expectativas tiene sobre roles, permisos y separación de información?
+- ¿Qué condiciones necesitaría cumplir el producto para que su organización lo adopte?
+
+**Recorridos complementarios de la entrega final**
+
+Cuando la versión evaluada incluya las funciones del Sprint 3, se
+incorporarán tareas para registrar un bloqueo y un comentario (US06),
+capturar una evidencia y asociarla a una tarea (US10), y consultar cambios
+remotos desde el dispositivo (US14). La sesión distinguirá el resultado
+de la acción de la percepción del participante sobre su facilidad de uso.
+También se observarán la actualización del perfil y el cierre de sesión
+mediante UG-08 y UG-09.
+
+**Procedimiento de moderación y observación**
+
+1. Presentar la sesión, registrar el segmento y obtener autorización
+   para la grabación y el uso de los datos acordados.
+2. Registrar dispositivo, plataforma, versión, idioma y condiciones de
+   conectividad que puedan afectar el recorrido.
+3. Comenzar con la landing y solicitar al participante que explique
+   qué entiende de la propuesta antes de describirle el producto.
+4. Presentar las consignas móviles de su segmento una por una y solicitar
+   que explique qué intenta hacer y qué espera que ocurra.
+5. Observar sin dirigir el recorrido. Si solicita ayuda, registrar la
+   intervención y distinguir el resultado asistido del independiente.
+6. Después de cada tarea, preguntar por dudas, mensajes e interpretación
+   del resultado. Registrar el resultado observable y su evidencia.
+7. Cerrar con preguntas de utilidad y mejoras, y confirmar el alcance
+   autorizado de uso de la grabación y las respuestas.
+
+**Resultados que se registrarán por tarea**
+
+Cada tarea se clasificará como completada sin ayuda, completada con ayuda
+o no completada. Se registrarán errores, retrocesos, solicitudes de ayuda
+y apreciaciones del participante. Si se mide el tiempo, se utilizará el
+inicio de la consigna y el final de la acción con el mismo criterio entre
+sesiones, conservando los tiempos reales del video.
+
+El análisis separará segmentos y plataformas y distinguirá los datos
+observados de las opiniones. Las proporciones se calcularán con el
+número real de participantes o intentos correspondientes, sin generalizar
+los resultados a toda la población ni atribuir efectos económicos a
+una muestra de validación de interfaz.
+
+### 4.3.2. Registro de Entrevistas
+
+<a id="4-3-2-registro-de-entrevistas"></a>
+
+El registro se organizará por segmento y, dentro de cada segmento, por
+sesión. Cada entrevista conservará una relación directa entre la persona,
+el producto probado, las tareas y los fragmentos del video que permiten
+consultar la evidencia.
+
+| **Elemento del registro** | **Contenido a documentar en cada sesión** |
+|:--------------------------|:------------------------------------------|
+| Participante y segmento | Nombre, apellidos, edad, distrito y relación de su experiencia con el segmento objetivo. |
+| Contexto de evaluación | Fecha real, plataforma, versión del producto, dispositivo e idioma utilizados. |
+| Evidencia audiovisual | Captura representativa, URL del video en el OneDrive indicado por el docente, minuto y segundo de inicio y duración real de la entrevista. |
+| Interacción observada | Tareas realizadas, resultados, ayudas, errores y referencias temporales a los fragmentos correspondientes. |
+| Resumen individual | Descripción de las apreciaciones, dificultades y expectativas respecto de las tareas realizadas. |
+| Relación con la evaluación | Problemas observados y su correspondencia con las categorías de 4.3.3. |
+
+Los resúmenes individuales describirán las respuestas e interacciones
+registradas. Las citas textuales conservarán su significado y se
+separarán de la interpretación del equipo. Las entrevistas de
+investigación de 2.2 permanecerán diferenciadas de este registro de
+interacción con la solución.
+
+### 4.3.3. Evaluaciones según heurísticas
+
+<a id="4-3-3-evaluaciones-segun-heuristicas"></a>
+
+El procedimiento de evaluación seguirá el Anexo E del enunciado:
+**UX Heuristics & Principles Evaluation — Usability, Inclusive Design e
+Information Architecture**. La aplicación del formato se vinculará a
+los recorridos y observaciones de las sesiones, diferenciando el diseño
+de la evaluación de sus resultados.
+
+**Identificación y alcance de la evaluación**
+
+| **Dato de diseño** | **Descripción** |
+|:-------------------|:----------------|
+| Carrera | Ingeniería de Software. |
+| Curso | 1ACC0238 — Aplicaciones para Dispositivos Móviles. |
+| NRC | 13975. |
+| Docente | David Gerardo Quevedo Velasco. |
+| Equipo evaluador | MDEPS. |
+| Producto a evaluar | Vantage PMO: Landing Page y aplicaciones Android y Flutter, identificando la versión utilizada. |
+| Personas participantes previstas | Representantes de los dos segmentos objetivo definidos en 1.3. |
+| Tareas incluidas en el diseño | Consignas de la sección 4.3.1, con su relación a User Flows e historias de usuario. |
+| Fuera del alcance de esta evaluación de UX | Auditoría de seguridad, certificación de accesibilidad, pruebas de carga y comprobación de ahorros económicos a largo plazo. |
+
+**Criterios de observación**
+
+| **Categoría** | **Criterio** | **Qué se observará** |
+|:--------------|:-------------|:--------------------|
+| Usability | Visibilidad del estado del sistema. | Si el usuario reconoce el resultado de guardar, exportar, sincronizar o cerrar sesión. |
+| Usability | Libertad y control del usuario. | Si puede cancelar, regresar o recuperarse sin perder datos inesperadamente. |
+| Usability | Consistencia y prevención de errores. | Si etiquetas, formatos y validaciones orientan la acción y evitan interpretaciones equivocadas. |
+| Inclusive Design | Experiencias comparables. | Si el significado de estados y acciones se comunica con texto y otros recursos, además del color o un icono aislado. |
+| Inclusive Design | Opciones de interacción. | Si los controles resultan utilizables con las formas de interacción observadas en el dispositivo. |
+| Inclusive Design | Comprensión en distintos contextos. | Si el idioma, las etiquetas y la presentación de mensajes permiten interpretar la tarea. |
+| Information Architecture | Facilidad para encontrar información. | Si el usuario localiza proyectos, indicadores, alertas, contacto y opciones de cuenta. |
+| Information Architecture | Claridad de etiquetas y organización. | Si entiende las categorías y puede anticipar dónde encontrará una función. |
+| Information Architecture | Utilidad del recorrido. | Si la navegación conecta la información general con la acción y el detalle necesarios. |
+
+**Escala de severidad**
+
+La severidad se asignará a problemas observados, tomando como referencia
+la frecuencia, el impacto y la posibilidad de continuar la tarea. Se
+utilizará la escala de cuatro niveles del Anexo E:
+
+| **Nivel** | **Clasificación** | **Criterio de aplicación** |
+|:----------|:------------------|:--------------------------|
+| 1 | Superficial | Dificultad de poca frecuencia y fácil de superar; mejora de baja urgencia. |
+| 2 | Menor | Dificultad más frecuente o que requiere mayor esfuerzo; prioridad baja para la siguiente versión. |
+| 3 | Mayor | Dificultad frecuente o difícil de resolver por el usuario; corrección de prioridad alta. |
+| 4 | Muy grave | Problema de gran impacto que impide continuar; corrección necesaria antes del lanzamiento. |
+
+**Consolidación y descripción de problemas**
+
+La tabla resumen de resultados tendrá las columnas exigidas por el
+Anexo E: número de problema, descripción, escala de severidad y
+heurística o principio afectado. La numeración se asignará a los
+hallazgos observados y cada fila se relacionará con una descripción
+detallada que contenga:
+
+- Nombre del problema, severidad y heurística o principio afectado.
+- Plataforma, versión, tarea y contexto en que se produjo.
+- Descripción del comportamiento observado y su efecto sobre la tarea.
+- Captura ilustrativa y referencia al fragmento del video de la sesión.
+- Recomendación concreta relacionada con la causa del problema.
+
+Los problemas repetidos se consolidarán conservando las sesiones que
+los respaldan. Una limitación identificada únicamente por inspección de
+código se distinguirá de un problema observado durante una sesión.
+La ausencia de observaciones sobre una tarea no se interpretará como
+conformidad ni como prueba de que todos sus usuarios pueden completarla.
