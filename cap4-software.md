@@ -2293,16 +2293,18 @@ la sección 2.4.3. El tablero del proyecto es
 
 | **Story** | **Actividad de ingeniería** | **Resultado a comprobar** |
 |:----------|:----------------------------|:--------------------------|
-| US08 | Conectar la vista de capacidad con la información de recursos y proyectos. | Consultar disponibilidad y asignaciones consistentes con los datos del portafolio. |
-| US08 | Validar una nueva asignación y recalcular la capacidad comprometida. | Registrar la asignación y detectar cuando exceda la capacidad disponible. |
-| US14 | Integrar listado y detalle de proyectos con el repositorio móvil. | Consultar los proyectos del usuario autorizado. |
-| US14 | Comprobar actualización local desde la fuente central con conectividad. | Recuperar cambios remotos y reflejarlos en la consulta móvil. |
-| US06 | Registrar el motivo de bloqueo asociado a una tarea. | Recuperar el bloqueo y su relación con la tarea después del registro. |
-| US06 | Registrar y consultar comentarios del historial de la tarea. | Conservar el contenido y la asociación de cada comentario. |
-| US10 | Integrar captura mediante el recurso del dispositivo y asociarla a proyecto o tarea. | Obtener una evidencia válida y recuperar su asociación desde el flujo de trabajo. |
-| US10 | Validar permisos del recurso y la cancelación del flujo. | Denegar la captura sin permiso y conservar la información existente. |
-| US15 | Aplicar asignación de roles y permisos a un usuario registrado. | Conservar el rol asignado y sus permisos asociados. |
-| US15 | Validar autorización en las operaciones protegidas. | Rechazar acciones no autorizadas sin exponer ni modificar el recurso protegido. |
+| US19 | Diseñar el formulario de registro de usuarios con los campos personales, de contacto, perfil profesional y selección de rol. | Presentar un formulario que permita ingresar los datos necesarios para crear una cuenta. |
+| US19 | Implementar el registro de usuarios y la validación de los campos obligatorios. | Crear la cuenta cuando los datos sean válidos y rechazar registros con información obligatoria incompleta. |
+| US18 | Implementar el formulario de inicio de sesión y su integración con el servicio de autenticación. | Permitir el acceso con credenciales válidas y rechazar credenciales incorrectas. |
+| US18 | Implementar el flujo de recuperación de contraseña mediante código de verificación enviado al correo electrónico. | Permitir verificar el código, actualizar la contraseña y acceder utilizando las nuevas credenciales. |
+| US20 | Diseñar la interfaz de consulta y edición de la información del perfil del usuario. | Mostrar los datos personales y permitir acceder a su edición. |
+| US20 | Implementar la actualización de datos personales y fotografía de perfil. | Guardar los cambios realizados y conservar la fotografía asociada a la cuenta. |
+| US21 | Implementar la funcionalidad de cierre de sesión para usuarios autenticados. | Finalizar la sesión activa y restringir el acceso a las funcionalidades que requieren autenticación. |
+| US21 | Gestionar la confirmación del cierre de sesión y la eliminación de las credenciales almacenadas. | Mantener la sesión activa cuando se cancela la operación y eliminar las credenciales cuando se confirma. |
+| TS02 | Implementar el mecanismo de almacenamiento local para la información relevante de los proyectos. | Conservar localmente los datos obtenidos desde los servicios internos. |
+| TS02 | Implementar la recuperación y actualización de información persistida entre sesiones. | Recuperar los datos almacenados al reiniciar la aplicación y mantener su consistencia. |
+| TS03 | Integrar el servicio externo de notificaciones móviles con los componentes correspondientes del sistema. | Permitir que los eventos configurados soliciten el envío de notificaciones al servicio externo. |
+| TS03 | Implementar el manejo de respuestas y errores del servicio de notificaciones. | Identificar el resultado de las solicitudes y controlar los errores cuando el servicio no se encuentre disponible. |
 
 La tabla descompone los escenarios existentes de 2.4.1 en trabajo técnico;
 no atribuye identificadores, horas o estados de tarjetas de Trello a
