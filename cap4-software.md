@@ -2494,11 +2494,13 @@ actividades que no figuran en las fuentes consultadas.
 
 <a id="4-2-3-4-development-evidence-for-sprint-review"></a>
 
-El backend y Android incorporaron cambios en sus ramas `main` el 29/11/2026. Flutter incorporó cambios en `develop` y conservaba en `main` la revisión de AV2 al momento de la consulta. La landing mantuvo la versión [9c3c684](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/9c3c6849f2633fab390b8c77b1d53850fab5526a). Las fechas de las tablas provienen de Git. La planificación del Sprint 3 figura como referencial en 4.2.3.1.
+El backend y Android incorporaron cambios en sus ramas `main` el 29/11/2026. Flutter integró `develop` en `main` el 30/11/2026 y la landing publicó el video About the Product ese mismo día. Las tablas por repositorio muestran el primer corte del 29/11; los cambios posteriores se listan en **Actualización del 30/11/2026**. Las fechas provienen de Git. La planificación del Sprint 3 figura como referencial en 4.2.3.1.
 
 - **Web Services.** Se añadió el filtro por usuario para proyectos, operaciones dedicadas de tareas y riesgos, consulta de perfil por usuario, persistencia de preferencias y analítica consolidada. Los cambios llegaron a `main` con el [PR #3](https://github.com/MDEPS-Team/MDEPS-Back-End/pull/3).
 - **Android.** `OfflineFirstProjectRepository` combina Retrofit y Room. Se añadieron sincronización de riesgos, perfil y preferencias, y pruebas de mapeo. La integración consta en el [PR #12](https://github.com/MDEPS-Team/MDEPS-Front-End/pull/12). CameraX y la asociación de URI a tareas ya existían en AV2.
-- **Flutter.** `develop` incorporó inicio de sesión y registro con Railway, SQLite para proyectos y tareas, captura con `image_picker`, biometría y exportación PDF. La app consulta feriados de Nager.Date. Para TS03 falta evidencia de envío de notificaciones mediante un proveedor.
+- **Flutter.** Incorporó inicio de sesión y registro con Railway, sincronización de proyectos, tareas, riesgos, perfil y analítica, SQLite local, captura con `image_picker`, biometría, exportación PDF, consulta de feriados en Nager.Date y la pantalla de Términos y Condiciones. Los cambios están en `main`.
+- **Android (30/11).** Se añadieron la pantalla de Términos y Condiciones (accesible desde el registro y el perfil) y el servicio externo Nager.Date, que avisa si la fecha de una iniciativa o un hito es feriado en el Perú.
+- **Pendiente de TS03.** Falta integrar un proveedor de notificaciones; el servicio de feriados no lo reemplaza.
 
 **Backend** · [Comparación desde AV2](https://github.com/MDEPS-Team/MDEPS-Back-End/compare/ee8bf9681f095fdd3dc1ef8bcb6ea89daf9b22d9...f96a58613b3392d104b57a6a99e9ba7eb16107a1)
 
@@ -2545,6 +2547,26 @@ La comparación de Git incluye `59a2dbb`, fechado el 09/11/2026 en Lima y regist
 | [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `develop` | [`fdee25f`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/fdee25f087f22afe9b1b9d5a48ae26f084ba9fe1) | feat(gro): integrate Nager.Date public holidays API with local cache | — | 2026-11-29 16:38 |
 | [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `develop` | [`3bab43d`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/3bab43df5482b8909e38c31574716a4eea01ee7b) | docs: add teammate setup and execution guide | — | 2026-11-29 17:19 |
 
+**Actualización del 30/11/2026**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date, Lima) |
+|:-----------|:-------|:----------|:---------------|:--------------------|:--------------------------|
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`49215f8`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/49215f8de41e6f2547dc5c869c9813f2b32a0934) | fix(pto): keep Kanban tasks when syncing projects | — | 2026-11-29 22:51 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`4b26284`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/4b262841578538c4c8bbcbdc351af3089a7c1022) | fix(pm): stop language switch from signing the user out | — | 2026-11-29 23:19 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`1b937ba`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/1b937ba81d1cc0c26e06f51ba6af48cf8d341d0c) | feat(ass): export analytics as a real Excel workbook | — | 2026-11-29 23:19 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`01f635d`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/01f635dfdb715bf983c8ad0a82b448fe898e3585) | feat(iam): link the device fingerprint to the user's account | — | 2026-11-29 23:19 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`83f9d39`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/83f9d3982184805088a82c1db92a8bf090f3356b) | Merge pull request #13 from MDEPS-Team/fix/kanban-task-sync | — | 2026-11-29 23:21 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`c3054f0`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/c3054f0884aa18a568d37c9c47a30e42b48f03db) | feat: add Terms and Conditions screen and public holiday service | — | 2026-11-30 12:47 |
+| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`1e93c6c`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/1e93c6c3dc9c4066ca70d8ff461c35cadbbbcad4) | ci: build the debug APK on every push to main | — | 2026-11-30 12:47 |
+| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `main` | [`cc63952`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/cc639521fb8f6265b2671e585bd129ed2b8e8ca5) | feat: finalize Railway sync, holiday validation and biometric auth | — | 2026-11-30 01:43 |
+| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `main` | [`5cc8c8a`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/5cc8c8aa396fdf58858e07518d8f8d256448a7f6) | Merge pull request #6 from MDEPS-Team/feat/backend-sync | — | 2026-11-30 01:45 |
+| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `main` | [`f0ed91c`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/f0ed91ce10bf2aee26b4018337c047a27ee7c3be) | Merge pull request #7 from MDEPS-Team/develop | — | 2026-11-30 01:46 |
+| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `main` | [`3ba5df2`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/3ba5df2e5e5706958dfa3e4ebb4948dc0d9e4821) | feat(iam): add Terms and Conditions screen | — | 2026-11-30 12:49 |
+| [MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | `main` | [`a0cf82c`](https://github.com/MDEPS-Team/MDEPS-flutter/commit/a0cf82c93b8828905a6a24b85f07835c74d81ed1) | ci: build the release APK and run tests on every push to main | — | 2026-11-30 12:49 |
+| [MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | `main` | [`7693e4e`](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/7693e4e44ec8fca6aa4d3b283df3d193e7f8636a) | feat: agregar video "About the product" en la sección Nosotros | — | 2026-11-30 12:14 |
+| [MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | `main` | [`055e4df`](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/055e4df7cee54a05b5b411041d9f9f0e5b372979) | Merge branch 'develop' into main: video About the product | — | 2026-11-30 12:14 |
+| [MDEPS-Landing-page](https://github.com/MDEPS-Team/MDEPS-Landing-page) | `main` | [`076a9d6`](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/076a9d60140086ecf6967f5f8b4bb5b3da4c7fdd) | feat: portada para el video "About the product" | — | 2026-11-30 12:28 |
+
 <a id="4235-testing-suite-evidence-for-sprint-review"></a>
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
@@ -2559,6 +2581,8 @@ Las ejecuciones de esta sección son reproducciones locales del 29/11/2026, hora
 | Flutter · persistencia en archivo | `flutter test test/pto_disk_reopen_test.dart` | 1 prueba aprobada. Recuperó proyecto y tarea tras reabrir SQLite en archivo y comprobó que una segunda cuenta empieza sin esos registros. |
 | Flutter · suite completa | `flutter test --reporter expanded` | 18 de 18 pruebas existentes aprobadas en el reintento secuencial sobre los cuatro archivos originales. El primer intento se interrumpió por límite de tiempo. |
 | Android · pruebas unitarias | `./gradlew --no-daemon testDebugUnitTest` | RESULTADO_ANDROID_TB2 |
+
+**Compilación automática (30/11/2026).** GitHub Actions compiló el APK de depuración de Android en [1e93c6c](https://github.com/MDEPS-Team/MDEPS-Front-End/actions/runs/46482687925) y el APK de publicación de Flutter en [a0cf82c](https://github.com/MDEPS-Team/MDEPS-flutter/actions/runs/46482695135), donde además aprobó la suite `flutter test`. Esta compilación no ejecuta las pruebas unitarias de Android ni sustituye las pruebas en dispositivo físico.
 
 **Trazabilidad por historia**
 
@@ -2617,22 +2641,24 @@ El backend reutiliza la suite Analytics de 4.2.1.5. Los dos escenarios BDD y la 
 
 <a id="4-2-3-6-execution-evidence-for-sprint-review"></a>
 
-Los recorridos de validación final conectan las funcionalidades del
-sprint con sus condiciones de aceptación. La base inspeccionada presenta
-los siguientes mecanismos por plataforma.
+Los recorridos de validación final conectan las funcionalidades del sprint con sus
+condiciones de aceptación. La tabla describe los mecanismos presentes en el código de
+`main` al 30/11/2026; la ejecución en dispositivo físico se evidencia por separado.
 
-| **Recorrido** | **Android** | **Flutter / backend** |
-|:--------------|:------------|:----------------------|
-| Consulta móvil y sincronización (US14) | ApiBackedProjectRepository combina consulta local y recuperación remota. | Flutter dispone de InMemoryProjectRepository con datos de demostración; su almacenamiento en memoria se distingue de persistencia y sincronización con la API. |
-| Captura de evidencia (US10) | ProjectDetailScreen solicita permiso CAMERA, abre CameraScreen y registra la URI en la tarea. | EvidenceCameraScreen devuelve una referencia simulada y una miniatura gráfica. |
-| Bloqueos y observaciones (US06) | Task incorpora estado y descripción; esos campos no acreditan un historial de bloqueos y comentarios. | La API de tareas expone un contador de comentarios; la persistencia del contenido requiere un recorrido específico de aceptación. |
-| Recursos y capacidad (US08) | El recorrido de usuario debe relacionar la asignación con su capacidad disponible. | El backend expone la consulta ResourcePlanningDashboardResource con asignaciones y capacidad; la consulta es distinta de registrar una nueva asignación. |
-| Roles y permisos (US15) | La validación contempla cada operación protegida, además del acceso inicial. | Los campos de rol del modelo no equivalen a autorización administrativa. Los controladores de ResourcePlanning y TaskCollaboration consultados utilizan AllowAnonymous. |
+| **Recorrido** | **Android** | **Flutter** |
+|:--------------|:------------|:------------|
+| Consulta móvil y sincronización (US14) | OfflineFirstProjectRepository combina Retrofit y Room. | Cliente HTTP hacia Railway y repositorios SQLite. |
+| Captura de evidencia (US10) | CameraX; la URI de la foto queda registrada en la tarea. | `image_picker` con la cámara del dispositivo. |
+| Acceso biométrico | BiometricPrompt con credenciales cifradas mediante Android Keystore. | `local_auth`. |
+| Servicio externo | Feriados del Perú (Nager.Date) en nueva iniciativa y nuevo hito. | Feriados del Perú (Nager.Date) en iniciativas y roadmap. |
+| Términos y Condiciones | Registro y Perfil. | Registro y Perfil. |
+| Bloqueos y observaciones (US06) | Task incorpora estado y descripción; no registra un historial de bloqueos y comentarios. | La API de tareas expone un contador de comentarios; el contenido requiere un recorrido de aceptación. |
+| Recursos y capacidad (US08) | El recorrido debe relacionar la asignación con la capacidad disponible. | El backend expone la consulta de capacidad, distinta de registrar una asignación. |
+| Roles y permisos (US15) | Selección de rol en el registro. | Selección de rol en el registro. |
 
-El archivo de cámara Android utiliza el directorio de caché y produce
-una URI local. Este mecanismo debe distinguirse de la carga de evidencia
-a un servidor o su conservación permanente entre dispositivos. La
-validación de cada plataforma debe respetar estas diferencias.
+La foto de evidencia permanece en el dispositivo y no se carga al servidor. La
+autorización por rol requiere verificación en el backend: algunos controladores
+declaran `AllowAnonymous`.
 
 
 #### Flutter – Evidencias de ejecución de la aplicación
@@ -2723,11 +2749,11 @@ Se comprobaron las publicaciones de la landing y el backend mediante registros d
 
 | Componente | Configuración y publicación | Evidencia y estado |
 |:-----------|:----------------------------|:-------------------|
-| Landing Page | GitHub Pages publica desde la raíz de `main`. La última publicación consultada conserva [9c3c684](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/9c3c6849f2633fab390b8c77b1d53850fab5526a), desplegado en AV2. | [Despliegue 7671121172](https://api.github.com/repos/MDEPS-Team/MDEPS-Landing-page/deployments/7671121172/statuses) con éxito el 10/11/2026 a las 01:42:08 UTC. [Landing pública](https://mdeps-team.github.io/MDEPS-Landing-page/) con HTTP 200 y renderizado comprobado el 29/11. **VERIFICADO**. |
+| Landing Page | GitHub Pages publica desde la raíz de `main`. Versión [076a9d6](https://github.com/MDEPS-Team/MDEPS-Landing-page/commit/076a9d6) con el video About the Product. | [Despliegue 8173272097](https://api.github.com/repos/MDEPS-Team/MDEPS-Landing-page/deployments/8173272097/statuses) registrado el 30/11/2026. [Landing pública](https://mdeps-team.github.io/MDEPS-Landing-page/). |
 | Backend | ASP.NET Core y [Dockerfile](https://github.com/MDEPS-Team/MDEPS-Back-End/blob/f96a58613b3392d104b57a6a99e9ba7eb16107a1/vantagePMO-platform/Dockerfile) para .NET 10. Railway registró la publicación de [f96a586](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/f96a58613b3392d104b57a6a99e9ba7eb16107a1). | [Despliegue 8154167421](https://api.github.com/repos/MDEPS-Team/MDEPS-Back-End/deployments/8154167421/statuses) exitoso el 30/11/2026 a las 00:50:57 UTC. Swagger y salud con HTTP 200 (4.2.3.7). **VERIFICADO** para despliegue y disponibilidad. |
 | Base de datos | MySQL según la configuración del backend. | La ruta de salud informó `database: connected` (4.2.3.7). **VERIFICADO** para conectividad. Persistencia de flujos de negocio pendiente de aceptación. |
-| Android | `main` en [3bbfd4b](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/3bbfd4b0588ae7ed1ac38f48966d36814da5e6eb). | **BLOQUEADO** para distribución e instalación. Pendientes registro de Firebase App Distribution o equivalente, revisión del artefacto e instalación en dispositivo físico. |
-| Flutter | `develop` en [3bab43d](https://github.com/MDEPS-Team/MDEPS-flutter/commit/3bab43df5482b8909e38c31574716a4eea01ee7b). | **BLOQUEADO** para distribución e instalación. Pendientes registro de publicación, revisión del artefacto e instalación en dispositivo físico. |
+| Android | `main` en [1e93c6c](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/1e93c6c). APK de depuración generado por GitHub Actions. | [Compilación exitosa](https://github.com/MDEPS-Team/MDEPS-Front-End/actions/runs/46482687925). **COMPILADO**. Pendientes la distribución con Firebase App Distribution y la instalación en dispositivo físico. |
+| Flutter | `main` en [a0cf82c](https://github.com/MDEPS-Team/MDEPS-flutter/commit/a0cf82c). APK de publicación (firmado con la clave de depuración) generado por GitHub Actions. | [Compilación y pruebas exitosas](https://github.com/MDEPS-Team/MDEPS-flutter/actions/runs/46482695135). **COMPILADO**. Pendientes la distribución con Firebase App Distribution y la instalación en dispositivo físico. |
 
 ![Landing pública consultada el 29/11/2026](assets/images/chapter-4/sprint-3/landing-verificacion.png)
 
@@ -2755,9 +2781,8 @@ Estas métricas permiten complementar la documentación de las actividades plani
 
 <a id="4-2-3-9-team-collaboration-insights-during-sprint"></a>
 
-La comparación conserva como referencia los últimos commits de main
-identificados en 4.2.3.4. Al momento de esta revisión, los historiales
-consultados no incorporan cambios posteriores a esos cortes.
+La comparación toma como referencia el último commit de `main` de la entrega AV2 y
+cuenta los commits incorporados hasta el 30/11/2026 (incluye los de integración).
 
 | **Repository** | **Referencia de comparación** | **Commits posteriores en main identificados** |
 |:---------------|:-----------------------------|:--------------------------------------------:|
@@ -2844,9 +2869,7 @@ credenciales o información empresarial reservada. Antes de comenzar,
 se identificará la versión del producto, conectividad y disponibilidad
 de las funciones que se van a evaluar.
 
-Una interfaz de diseño o una simulación se identificará como tal. Por
-ejemplo, la cámara simulada de Flutter descrita en 4.2.3 no se utilizará
-como demostración de captura desde el dispositivo físico. El alcance de
+Una interfaz de diseño o una simulación se identificará como tal. El alcance de
 la sesión debe corresponder a la versión que utiliza el participante.
 
 **Preguntas de presentación y contexto**
