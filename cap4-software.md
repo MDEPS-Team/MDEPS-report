@@ -2010,14 +2010,14 @@ presenta como generación de PDF o XLSX.
 
 La captura muestra el rediseño integrado durante AV2. La integración Android con la API se describe en el reporte de participación y los commits de 4.2.2.4.
 
-#### Planes y precios
-![Planes y precios de Vantage PMO](../assets/vantage-planes-precios.png)
+### Planes y precios
+![Planes y precios de Vantage PMO](assets/vantage-planes-precios.png)
 
-#### Asistente IA y estado del portafolio
-![Asistente IA y estado del portafolio](../assets/vantage-asistente-ia-estado-portafolio.png)
+### Asistente IA y estado del portafolio
+![Asistente IA y estado del portafolio](assets/vantage-asistente-ia-estado-portafolio.png)
 
-#### Asistente IA para planificación de proyectos
-![Asistente IA para planificación de proyectos](../assets/vantage-asistente-ia-plan-proyecto.png)
+### Asistente IA para planificación de proyectos
+![Asistente IA para planificación de proyectos](assets/vantage-asistente-ia-plan-proyecto.png)
 
 <a id="4227-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
@@ -2660,6 +2660,42 @@ La foto de evidencia permanece en el dispositivo y no se carga al servidor. La
 autorización por rol requiere verificación en el backend: algunos controladores
 declaran `AllowAnonymous`.
 
+
+#### Flutter – Evidencias de ejecución de la aplicación
+
+A continuación, se presentan las evidencias visuales de la ejecución de Vantage PMO en la plataforma Flutter para Android. Estas capturas permiten identificar las principales interfaces de la aplicación y los componentes disponibles para la gestión y seguimiento del portafolio de proyectos.
+
+##### 1. Dashboard principal
+
+![Dashboard principal de Vantage PMO en Flutter](assets/01-dashboard-flutter.png)
+
+El dashboard principal presenta una visión general del portafolio, mostrando indicadores de desempeño, proyectos activos, hitos alcanzados, salud global y capacidad del equipo. Asimismo, permite identificar iniciativas prioritarias y alertas que requieren atención.
+
+##### 2. Gestión de proyectos
+
+![Gestión de proyectos en Flutter](assets/02-projects-flutter.png)
+
+Esta interfaz permite visualizar las iniciativas registradas, consultar sus estados, porcentajes de avance y tareas completadas. También incorpora herramientas de búsqueda y filtros para facilitar la localización y el seguimiento de los proyectos.
+
+##### 3. Módulo de analítica
+
+![Módulo de analítica en Flutter](assets/03-analytics-flutter.png)
+
+El módulo de analítica presenta indicadores relacionados con la salud del portafolio, la distribución de riesgos y la carga por dominio técnico. Esta información facilita la identificación de áreas críticas y el seguimiento del desempeño general.
+
+##### 4. Módulo de gobernanza
+
+![Módulo de gobernanza en Flutter](assets/04-governance-flutter.png)
+
+Esta sección presenta los protocolos y políticas de gobernanza, así como las iniciativas que requieren intervención. También muestra indicadores de asignación, consumo presupuestario y cumplimiento, junto con opciones para consultar matrices de riesgos y líneas de tiempo.
+
+##### 5. Gestión de perfil y cuenta
+
+![Gestión de perfil y cuenta en Flutter](assets/05-profile-flutter.png)
+
+La pantalla de perfil presenta la información del usuario, su cargo y los indicadores asociados a su cuenta. Además, muestra opciones relacionadas con la seguridad, el correo corporativo, la autenticación empresarial y la actualización de credenciales.
+
+
 <a id="4237-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -2748,12 +2784,12 @@ Estas métricas permiten complementar la documentación de las actividades plani
 La comparación toma como referencia el último commit de `main` de la entrega AV2 y
 cuenta los commits incorporados hasta el 30/11/2026 (incluye los de integración).
 
-| **Repository** | **Referencia AV2** | **Commits posteriores en main** |
-|:---------------|:-------------------|:-------------------------------:|
-| MDEPS-Back-End | ee8bf96 | 12 |
-| MDEPS-Front-End | 6bcaad1 | 13 |
-| MDEPS-flutter | c26c691 | 9 |
-| MDEPS-Landing-page | 9c3c684 | 3 |
+| **Repository** | **Referencia de comparación** | **Commits posteriores en main identificados** |
+|:---------------|:-----------------------------|:--------------------------------------------:|
+| MDEPS-Back-End | ee8bf96 | 15 |
+| MDEPS-Front-End | 6bcaad1 | 12 |
+| MDEPS-flutter | c26c691 | 13 |
+| MDEPS-Landing-page | 9c3c684 | 6 |
 
 Este recuento compara versiones consultadas; no representa un conteo de
 horas ni demuestra ausencia de trabajo fuera de main. Los aportes y
