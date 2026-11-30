@@ -43,6 +43,6 @@ El Video About-the-Product está dirigido a los visitantes de la Landing Page qu
 
 El Video About-the-Team resume el proceso de trabajo del equipo MDEPS en el desarrollo de Vantage PMO e incluye el testimonio de cada integrante sobre las actividades realizadas y las competencias desarrolladas. Esta es la primera versión del video, elaborada para la entrega AV2.
 
-**URL del video (OneDrive):** [Video About-the-Team - AV2](https://1drv.ms/v/c/191e2f4b07143ce2/IQDfwQzV-rMmQKk-hSvGbiupAU9wqEwuYVd7DgHNxvHs_zo?e=ToMggG)
+**URL del video (OneDrive):** [Video About-the-Team - TB2](https://1drv.ms/v/c/191e2f4b07143ce2/IQDfwQzV-rMmQKk-hSvGbiupAU9wqEwuYVd7DgHNxvHs_zo?e=ToMggG)
 </div>
 
