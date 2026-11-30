@@ -1693,7 +1693,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura y los campos necesarios para registrar riesgos asociados a los proyectos.</td>
     <td>4 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1702,7 +1702,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar las funcionalidades para registrar, consultar y actualizar los riesgos identificados en los proyectos.</td>
     <td>8 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US09</td>
@@ -1712,7 +1712,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura de organización y clasificación de los documentos asociados a cada proyecto.</td>
     <td>4 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1721,7 +1721,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar las operaciones necesarias para registrar, almacenar y consultar documentos de los proyectos.</td>
     <td>8 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US11</td>
@@ -1731,7 +1731,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir los indicadores y elementos visuales necesarios para presentar información sobre el desempeño del portafolio.</td>
     <td>4 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1740,7 +1740,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar la consulta y presentación de indicadores de desempeño de los proyectos.</td>
     <td>8 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US12</td>
@@ -1750,7 +1750,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura y los datos que serán incluidos en los reportes de desempeño de los proyectos.</td>
     <td>4 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1759,7 +1759,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Implementar la generación de reportes utilizando la información disponible de los indicadores y proyectos.</td>
     <td>10 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US13</td>
@@ -1769,7 +1769,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Identificar los eventos relevantes y definir los criterios para generar alertas y notificaciones a los usuarios.</td>
     <td>4 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1778,7 +1778,27 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar la funcionalidad para generar y presentar alertas relacionadas con eventos relevantes de los proyectos.</td>
     <td>8 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>SP01</td>
+    <td>Investigar estrategia de persistencia y sincronización de información móvil</td>
+    <td>T032</td>
+    <td>Evaluación de persistencia móvil</td>
+    <td>Evaluar alternativas de persistencia local y sincronización de información para la aplicación móvil.</td>
+    <td>3 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>SP02</td>
+    <td>Investigar tecnología externa para notificaciones móviles</td>
+    <td>T033</td>
+    <td>Evaluación de notificaciones móviles</td>
+    <td>Analizar alternativas tecnológicas para gestionar notificaciones asociadas a eventos relevantes del proyecto.</td>
+    <td>3 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Done</td>
   </tr>
 </table>
 
@@ -1801,60 +1821,60 @@ A continuación se presentan los commits de implementación del Sprint 2 (del 20
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | c3d46eb | First contribution to the Android project | — | 2026-10-09 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 6eb5773 | feat(iam): initialize DDD directory structure and core dependencies | — | 2026-11-03 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | f3ec7d3 | feat(iam): implement domain models and DataStore local storage | — | 2026-11-03 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | cd2432f | feat(iam): build LoginScreen UI with i18n and accessibility support | — | 2026-11-03 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 641e245 | feat(iam): integrate biometric authentication for autonomous learning requirement | — | 2026-11-03 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 2cc9ad1 | feat(iam): build ProfileScreen and implement device gallery access for avatar | — | 2026-11-03 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 4ac9f8f | feat(iam): implement ViewModels, RESTful API integration logic and restore navigation | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 00a8973 | feat(pto): initialize DDD directory structure and core dependencies for Room and CameraX | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | e6511f6 | feat(pto): implement domain models and Room local database for offline persistence | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 6e1ef46 | feat(pto): build Projects and Tasks UI with strict i18n and a11y compliance | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | bb976bd | feat(pto): implement native PDF generation and export via FileProvider for autonomous learning requirement | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 77bd8a6 | feat(pto): implement ViewModel, state management and navigation wiring for PTO module | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 1f3ce1d | feat(gro): initialize DDD structure and core domain models for Risks and Milestones | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 8a65627 | feat(gro): implement Room local database and offline-first repositories for risks and milestones | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 296b277 | feat(gro): build interactive Risk Matrix UI with i18n, a11y and swipe-to-resolve gestures | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | df5a488 | feat(gro): build custom interactive Milestone Timeline UI with dynamic graphics, i18n and a11y | — | 2026-11-04 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 9d3de76 | feat(gro): implement GroViewModel, UDF state management and navigation for interactive B2B dashboards | — | 2026-11-06 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 25e6856 | feat(integration): wire real project data to Home and centralize cross-module navigation in ProjectDetailScreen | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | eb3150b | feat(integration): persist profile avatar via DataStore and wire real metrics to Home dashboard | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | a2595b0 | feat(ass): implement AnalyticsViewModel to calculate real cross-module KPIs from PTO and GRO data | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | d0bd3cf | style(ui): inject fluid animations, material elevation and snackbar feedback for a premium B2B experience | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | e483460 | style(ui): Interface improvements | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 97ff52e | feat(i18n): implement dynamic per-app language selection in ProfileScreen | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/home-project-improvements | eda5b0b | feat(ui): improve home and project screens | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | d5bb95a | chore: ignore Kotlin compiler cache and remove error logs from repo | — | 2026-11-07 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fefbb98 | feat: add motion components and success animation. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 90b38e7 | feat: add roadmap screen and kanban shortcuts. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aa1f413 | feat: revamp home dashboard and implement Kanban board UI. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3ed7978 | feat: add registration and recovery view models. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3a18f9a | feat: expand auth contract for registration and reset. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | eeb274d | feat: add mock registration and reset auth flows. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f0b42f | chore: set GRO snackbar duration to long. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 4eeebb8 | feat: add multi-step authentication flows and splash screen UI. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f64d2b | feat: add Kanban view model and milestone digest. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fc8115c | feat: add Kanban task fields and Room database migration. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 99e9cbc | feat: add authentication flow and Kanban/Roadmap navigation routes. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 931534e | chore: add IAM and portfolio resource strings. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 2fad523 | chore: make gradlew executable. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aed96eb | refactor: move profile code from IAM to PM package. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 27d0be0 | refactor: move profile preferences to PM domain repository. | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 9883f1d | chore: update app branding icons and brand mark. | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | c3d46eb | First contribution to the Android project | Establishes the initial contribution and project setup for the Android application. | 2026-10-09 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 6eb5773 | feat(iam): initialize DDD directory structure and core dependencies | Initializes the IAM bounded context with its DDD directory structure and the core dependencies required for implementation. | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | f3ec7d3 | feat(iam): implement domain models and DataStore local storage | Implements IAM domain models and local DataStore persistence to support application data storage. | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | cd2432f | feat(iam): build LoginScreen UI with i18n and accessibility support | Builds the login interface with internationalization and accessibility support. | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 641e245 | feat(iam): integrate biometric authentication for autonomous learning requirement | Integrates biometric authentication capabilities into the application's access flow. | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 2cc9ad1 | feat(iam): build ProfileScreen and implement device gallery access for avatar | Implements the profile screen and access to the device gallery for selecting a profile avatar. | 2026-11-03 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/iam | 4ac9f8f | feat(iam): implement ViewModels, RESTful API integration logic and restore navigation | Implements ViewModels, API integration logic and navigation restoration for the IAM flows. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 00a8973 | feat(pto): initialize DDD directory structure and core dependencies for Room and CameraX | Initializes the PTO bounded context and integrates the dependencies required for Room persistence and CameraX functionality. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | e6511f6 | feat(pto): implement domain models and Room local database for offline persistence | Implements PTO domain models and Room database persistence to support offline project and task data storage. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 6e1ef46 | feat(pto): build Projects and Tasks UI with strict i18n and a11y compliance | Builds the projects and tasks interface while applying internationalization and accessibility requirements. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | bb976bd | feat(pto): implement native PDF generation and export via FileProvider for autonomous learning requirement | Implements native PDF report generation and file export using FileProvider. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/pto | 77bd8a6 | feat(pto): implement ViewModel, state management and navigation wiring for PTO module | Integrates the PTO ViewModel, state management and navigation to connect the projects and tasks module. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 1f3ce1d | feat(gro): initialize DDD structure and core domain models for Risks and Milestones | Initializes the GRO bounded context and its domain models for risk and milestone management. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 8a65627 | feat(gro): implement Room local database and offline-first repositories for risks and milestones | Implements local Room persistence and offline-first repositories for risks and milestones. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 296b277 | feat(gro): build interactive Risk Matrix UI with i18n, a11y and swipe-to-resolve gestures | Implements an interactive risk matrix with localization, accessibility and swipe-based risk resolution interactions. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | df5a488 | feat(gro): build custom interactive Milestone Timeline UI with dynamic graphics, i18n and a11y | Implements an interactive milestone timeline with dynamic graphics, internationalization and accessibility support. | 2026-11-04 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/gro | 9d3de76 | feat(gro): implement GroViewModel, UDF state management and navigation for interactive B2B dashboards | Integrates GroViewModel, UDF state management and navigation for the governance dashboards. | 2026-11-06 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 25e6856 | feat(integration): wire real project data to Home and centralize cross-module navigation in ProjectDetailScreen | Connects project data to the Home screen and centralizes navigation across modules through ProjectDetailScreen. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | eb3150b | feat(integration): persist profile avatar via DataStore and wire real metrics to Home dashboard | Persists the profile avatar using DataStore and connects real project metrics to the Home dashboard. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | a2595b0 | feat(ass): implement AnalyticsViewModel to calculate real cross-module KPIs from PTO and GRO data | Implements AnalyticsViewModel to calculate KPIs using data from the PTO and GRO modules. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | d0bd3cf | style(ui): inject fluid animations, material elevation and snackbar feedback for a premium B2B experience | Enhances the interface with fluid animations, Material elevation effects and Snackbar feedback. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | e483460 | style(ui): Interface improvements | Applies general interface improvements to enhance the application's visual presentation and usability. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/core-integration | 97ff52e | feat(i18n): implement dynamic per-app language selection in ProfileScreen | Implements dynamic language selection for the application through the ProfileScreen preferences. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/home-project-improvements | eda5b0b | feat(ui): improve home and project screens | Improves the Home and project screens to enhance the application's navigation and presentation. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | d5bb95a | chore: ignore Kotlin compiler cache and remove error logs from repo | Updates repository ignore rules to exclude Kotlin compiler cache files and error logs. | 2026-11-07 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fefbb98 | feat: add motion components and success animation. | Adds motion components and success animations to improve user feedback. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 90b38e7 | feat: add roadmap screen and kanban shortcuts. | Adds the roadmap screen and shortcuts for accessing the Kanban board. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aa1f413 | feat: revamp home dashboard and implement Kanban board UI. | Revamps the Home dashboard and implements the Kanban board interface. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3ed7978 | feat: add registration and recovery view models. | Adds ViewModels to support user registration and password recovery flows. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3a18f9a | feat: expand auth contract for registration and reset. | Extends the authentication contract to support registration and password reset operations. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | eeb274d | feat: add mock registration and reset auth flows. | Implements mock authentication flows for registration and password reset. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f0b42f | chore: set GRO snackbar duration to long. | Configures a longer Snackbar duration in the GRO module to improve feedback visibility. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 4eeebb8 | feat: add multi-step authentication flows and splash screen UI. | Implements multi-step authentication screens and the splash screen interface. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 3f64d2b | feat: add Kanban view model and milestone digest. | Adds the Kanban ViewModel and milestone summary functionality. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | fc8115c | feat: add Kanban task fields and Room database migration. | Adds task-related database fields and updates the Room database schema through a migration. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 99e9cbc | feat: add authentication flow and Kanban/Roadmap navigation routes. | Adds authentication navigation routes and navigation paths for Kanban and Roadmap features. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 931534e | chore: add IAM and portfolio resource strings. | Adds resource strings for the IAM and portfolio modules. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 2fad523 | chore: make gradlew executable. | Updates the Gradle wrapper permissions to allow executable usage. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | aed96eb | refactor: move profile code from IAM to PM package. | Refactors the profile implementation by moving its code from the IAM package to the PM package. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 27d0be0 | refactor: move profile preferences to PM domain repository. | Moves profile preferences management to the PM domain repository. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 9883f1d | chore: update app branding icons and brand mark. | Updates the application's branding icons and brand mark. | 2026-11-08 |
 | [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | develop | 59a2dbb | feat: add IntelliJ Markdown preview settings. | Configure the project to use the experimental Compose Markdown preview panel in IntelliJ-based IDEs. | 2026-11-09 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/android-network-iam | 09ffd31 | feat(android): connect Sign-In and Sign-Up flows with Railway backend and fix JWT token settings | — | 2026-11-10 |
-| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/Connection-backend-and-frontend | b14932e | Connection-backend-and-frontend | — | 2026-11-10 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/android-network-iam | 09ffd31 | feat(android): connect Sign-In and Sign-Up flows with Railway backend and fix JWT token settings | Connects the Android Sign-In and Sign-Up flows with the deployed Railway backend and adjusts JWT token configuration. | 2026-11-10 |
+| [MDEPS-Team/MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | feature/Connection-backend-and-frontend | b14932e | Connection-backend-and-frontend | Establishes the integration connection between the Android frontend and the backend services. | 2026-11-10 |
 
 #### Aplicación multiplataforma (Flutter)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main | 1c28135 | chore: initialize flutter project base | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | e29cc93 | feat(core): setup DDD folder structure and main bottom navigation | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | 54f4bfe | feat(core): add governance tab to main navigation | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-iam-ui | c705d00 | feat(iam): build static ui for login and basic profile structure | — | 2026-11-08 |
-| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-pm-ui | a81a139 | feat(pm): implement modular static UI for profile management | — | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | main | 1c28135 | chore: initialize flutter project base | Inicialización de la estructura base del proyecto Flutter. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | e29cc93 | feat(core): setup DDD folder structure and main bottom navigation | Organización inicial de la aplicación mediante una estructura basada en DDD y configuración de la navegación principal inferior. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-core-arch | 54f4bfe | feat(core): add governance tab to main navigation | Incorporación del módulo de gobernanza como una sección accesible desde la navegación principal. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-iam-ui | c705d00 | feat(iam): build static ui for login and basic profile structure | Implementación inicial de la interfaz de inicio de sesión y estructura básica del perfil de usuario. | 2026-11-08 |
+| [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-pm-ui | a81a139 | feat(pm): implement modular static UI for profile management | Implementación de la interfaz modular inicial correspondiente a la gestión del perfil. | 2026-11-08 |
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 0a668ce | build: add flutter_localizations and intl dependencies | Required for Spanish/English Material localizations and locale-aware date and number formatting. | 2026-11-10 |
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 62d9e49 | feat(core): add Vantage design tokens and light/dark themes | VxPalette theme extension with the neutrals from the PMO mockups, brand accents and a Material 3 theme for the default and Dark Studio modes. | 2026-11-10 |
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | eea62d8 | feat(core): add bilingual string catalog and lookup helpers | Generated EN/ES catalog mirroring the reference app resources, extra strings for Figma-only screens and context.tr/trPlural/trArray helpers. | 2026-11-10 |
@@ -1889,6 +1909,7 @@ A continuación se presentan los commits de implementación del Sprint 2 (del 20
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 9494789 | feat(pm): rebuild profile screen with account and preference sheets | Profile hero, KPIs, account and security, PMO preferences, Dark Studio, language switch, access tier, avatar picker and logout confirmation. | 2026-11-10 |
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | 2b9ed44 | feat(core): wire auth gate and tabbed app shell | Splash/login/register/recovery gate, five-tab shell with nested navigation for full-screen flows and first-run onboarding. Removes the placeholder screens an... | 2026-11-10 |
 | [MDEPS-Team/MDEPS-flutter](https://github.com/MDEPS-Team/MDEPS-flutter) | feature/flutter-figma-ui | e89023b | test: cover auth, navigation, profile and layout overflow | Registration validation, five-tab tour, language switch, profile modals and logout, project hub to kanban, and phone-width overflow smoke tests in light and... | 2026-11-10 |
+
 
 #### Landing Page
 
@@ -1988,6 +2009,15 @@ presenta como generación de PDF o XLSX.
 ![Landing Page desplegada](assets/images/chapter-4/sprint-2/landing-deployed.png)
 
 La captura muestra el rediseño integrado durante AV2. La integración Android con la API se describe en el reporte de participación y los commits de 4.2.2.4.
+
+#### Planes y precios
+![Planes y precios de Vantage PMO](../assets/vantage-planes-precios.png)
+
+#### Asistente IA y estado del portafolio
+![Asistente IA y estado del portafolio](../assets/vantage-asistente-ia-estado-portafolio.png)
+
+#### Asistente IA para planificación de proyectos
+![Asistente IA para planificación de proyectos](../assets/vantage-asistente-ia-plan-proyecto.png)
 
 <a id="4227-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
@@ -2340,7 +2370,6 @@ La tabla descompone los escenarios existentes de 2.4.1 en trabajo técnico;
 no atribuye identificadores, horas o estados de tarjetas de Trello a
 actividades que no figuran en las fuentes consultadas.
 
-
 **Registro de tareas de ingeniería incorporado en main**
 
 <table border="1" cellspacing="0" cellpadding="5">
@@ -2371,7 +2400,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir la estructura para registrar recursos y visualizar su disponibilidad y capacidad dentro de los proyectos.</td>
     <td>4 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2380,7 +2409,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las funcionalidades para asignar recursos considerando su disponibilidad y capacidad.</td>
     <td>10 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US14</td>
@@ -2390,7 +2419,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Diseñar la interfaz que permita consultar información de los proyectos desde dispositivos móviles.</td>
     <td>4 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2399,7 +2428,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar la funcionalidad para consultar la información de los proyectos mediante dispositivos móviles.</td>
     <td>8 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US06</td>
@@ -2409,7 +2438,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir los campos y componentes necesarios para registrar bloqueos y observaciones asociados a las tareas.</td>
     <td>3 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2418,7 +2447,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las funcionalidades para registrar y consultar bloqueos y observaciones relacionadas con las tareas.</td>
     <td>6 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US10</td>
@@ -2428,7 +2457,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir el flujo de interacción para capturar y adjuntar evidencias utilizando recursos disponibles en el dispositivo.</td>
     <td>4 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2437,7 +2466,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar la funcionalidad para registrar y asociar evidencias a las actividades de los proyectos.</td>
     <td>8 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US15</td>
@@ -2447,7 +2476,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir los roles de usuario y los permisos correspondientes para controlar el acceso a las funcionalidades del sistema.</td>
     <td>4 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2456,7 +2485,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las reglas de autorización y asignación de permisos de acuerdo con los roles definidos.</td>
     <td>10 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
 </table>
 
@@ -2494,11 +2523,18 @@ La comparación de Git incluye `59a2dbb`, fechado el 09/11/2026 en Lima y regist
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date, Lima) |
 |:-----------|:-------|:----------|:---------------|:--------------------|:--------------------------|
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `feat/backend` | [`8da28f1`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/8da28f14aebf55aceb65a14a23d2c2f2d2b82bd8) | feat(network): sync collaboration-tasks, risks, user-settings and live analytics | — | 2026-11-29 20:17 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`00868ed`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/00868eddeae7f10f9286460f1724eea63589ac92) | Merge pull request #11 from MDEPS-Team/feat/backend | feat(network): sync collaboration-tasks, risks, user-settings and liv… | 2026-11-29 20:22 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`af29fc8`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/af29fc821e1ef967bda33728a10fb336a0828d3c) | chore: resolve merge conflicts keeping latest develop sync implementation | — | 2026-11-29 20:33 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`e606f97`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/e606f976d15d720f1f99bea3ea9fcabd78161dae) | fix: remove legacy files left over from main merge | — | 2026-11-29 20:38 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`3bbfd4b`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/3bbfd4b0588ae7ed1ac38f48966d36814da5e6eb) | Merge pull request #12 from MDEPS-Team/develop | Develop | 2026-11-29 20:44 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`a2399a0`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/a2399a05b5972b6b7a478c4e2b72b6cbc2baabe3) | feat(health): add database-aware health check endpoint | — | 2026-11-29 19:07 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`19d2e75`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/19d2e75a2dcfd432a51e72abe34470ce1c64f3ee) | feat(swagger): add JWT Bearer security definition to OpenAPI | — | 2026-11-29 19:10 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`5b6e7ce`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/5b6e7ce79860d81a49f6945341642e1cca187cc7) | feat(profiles): add userId lookup endpoint and clean date validation | — | 2026-11-29 19:14 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`0fa8863`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/0fa88631876f9ba181f6951a109ceeb16dde5be9) | feat(settings): persist user preferences per userId in MySQL | — | 2026-11-29 19:22 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`3cb7bd5`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/3cb7bd56419df2ca2a712323f7fff432e9937879) | feat(projects): support userId filter, descending order and DELETE endpoint | — | 2026-11-29 19:26 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`2fc8359`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/2fc8359e400d0aabe81eaae5d07d0042383db04d) | feat(tasks): add mobile-friendly collaboration-tasks endpoints and safe defaults | — | 2026-11-29 19:32 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`e2b0859`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/e2b08598e3ecaf9754742b012cc6487ed71f6378) | feat(risks): implement POST, PUT and DELETE endpoints for mobile governance | — | 2026-11-29 19:37 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`bd44483`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/bd4448311c6123cdfcb8394c19765b1c7d732b1f) | feat(analytics): add live-summary endpoint computed from projects, tasks and risks | — | 2026-11-29 19:41 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`1000dc8`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/1000dc84c8c26d7065c853bdf958ce932889eb60) | feat(core): standardize ProblemDetails error responses and mobile JSON options | — | 2026-11-29 19:44 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`ef3c1c0`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/ef3c1c06962c3734ad60af45c9a2d1de47b0b152) | feat(api): add single-item GET by id endpoints for tasks and risks | — | 2026-11-29 19:47 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `develop` | [`03ef50a`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/03ef50a78190c71e58122bd59858d4047777d7db) | Merge pull request #2 from MDEPS-Team/feat/mobile-api-enhancements | Feat/mobile api enhancements | 2026-11-29 19:49 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `main` | [`f96a586`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/f96a58613b3392d104b57a6a99e9ba7eb16107a1) | Merge pull request #3 from MDEPS-Team/develop | Develop | 2026-11-29 19:50 |
 
 **Flutter** · [Comparación desde AV2](https://github.com/MDEPS-Team/MDEPS-flutter/compare/c26c691b54023bbb9e85c04bcd7548ae78e709cd...3bab43df5482b8909e38c31574716a4eea01ee7b)
 
@@ -2663,6 +2699,23 @@ Se comprobaron las publicaciones de la landing y el backend mediante registros d
 
 <a id="4239-team-collaboration-insights-during-sprint"></a>
 #### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La ejecución del Sprint 3 estuvo orientada a dar continuidad al desarrollo e integración de los componentes de MDEPS, mediante la coordinación de las actividades técnicas del equipo, la gestión de versiones y el seguimiento de las contribuciones registradas en los repositorios del proyecto.
+
+El trabajo colaborativo del equipo se apoyó en los siguientes aspectos:
+
+- **Integración de componentes:** Se coordinaron las actividades de desarrollo e integración de los componentes del sistema para mantener la continuidad del trabajo técnico.
+- **Desarrollo colaborativo:** Los integrantes contribuyeron en las actividades asignadas de acuerdo con la planificación de la iteración y las necesidades identificadas en el proyecto.
+- **Gestión de versiones:** Se utilizaron repositorios GitHub para registrar los cambios realizados y mantener un historial de las contribuciones técnicas.
+- **Integración de cambios:** Los procesos de integración y los Pull Requests permitieron organizar y consolidar los cambios registrados en los repositorios.
+- **Documentación técnica:** Se mantuvo el registro documental relacionado con las actividades de desarrollo y los avances de la iteración.
+- **Seguimiento de contribuciones:** Los registros de GitHub permitieron identificar la actividad desarrollada por los integrantes y disponer de información para el seguimiento de la colaboración durante el Sprint 3.
+
+### Analíticos de GitHub — Sprint 3
+
+Los analíticos de GitHub constituyen un respaldo complementario para el seguimiento de la actividad técnica del Sprint 3, permitiendo visualizar los commits registrados, la participación de los integrantes, las contribuciones individuales y los procesos de integración realizados en los repositorios del proyecto.
+
+Estas métricas permiten complementar la documentación de las actividades planificadas y contrastar los registros de contribución con el trabajo documentado durante la iteración.
 
 <a id="4-2-3-9-team-collaboration-insights-during-sprint"></a>
 
