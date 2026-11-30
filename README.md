@@ -135,7 +135,9 @@ El historial del repositorio del informe registra la revisión del Capítulo IV 
 | 28/11/2026 | [840c451](https://github.com/MDEPS-Team/MDEPS-report/commit/840c451) | Protocolo de entrevistas de validación y corrección de referencias de configuración. |
 | 28/11/2026 | [95e2475](https://github.com/MDEPS-Team/MDEPS-report/commit/95e2475) | Integración de main y conciliación del Capítulo IV, conservando las evidencias incorporadas por el equipo. |
 
-El último registro es un commit de merge y se presenta por su función de integración; no se contabiliza como una contribución adicional de implementación. Estos registros documentan cambios en el informe y no acreditan por sí solos la ejecución de pruebas, entrevistas o despliegues de TB2.
+<div align="center">
+<img width="1286" height="480" alt="image" src="https://github.com/user-attachments/assets/835be446-5d9d-4249-8f87-f1d21f3e4939" />
+</div>
 
 ---
 
