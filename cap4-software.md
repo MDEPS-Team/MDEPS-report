@@ -1693,7 +1693,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura y los campos necesarios para registrar riesgos asociados a los proyectos.</td>
     <td>4 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1702,7 +1702,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar las funcionalidades para registrar, consultar y actualizar los riesgos identificados en los proyectos.</td>
     <td>8 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US09</td>
@@ -1712,7 +1712,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura de organización y clasificación de los documentos asociados a cada proyecto.</td>
     <td>4 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1721,7 +1721,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar las operaciones necesarias para registrar, almacenar y consultar documentos de los proyectos.</td>
     <td>8 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US11</td>
@@ -1731,7 +1731,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir los indicadores y elementos visuales necesarios para presentar información sobre el desempeño del portafolio.</td>
     <td>4 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1740,7 +1740,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar la consulta y presentación de indicadores de desempeño de los proyectos.</td>
     <td>8 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US12</td>
@@ -1750,7 +1750,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Definir la estructura y los datos que serán incluidos en los reportes de desempeño de los proyectos.</td>
     <td>4 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1759,7 +1759,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Implementar la generación de reportes utilizando la información disponible de los indicadores y proyectos.</td>
     <td>10 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US13</td>
@@ -1769,7 +1769,7 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Identificar los eventos relevantes y definir los criterios para generar alertas y notificaciones a los usuarios.</td>
     <td>4 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -1778,7 +1778,27 @@ User Stories o de tarjetas que el reporte no especifica.
     <td>Desarrollar la funcionalidad para generar y presentar alertas relacionadas con eventos relevantes de los proyectos.</td>
     <td>8 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>SP01</td>
+    <td>Investigar estrategia de persistencia y sincronización de información móvil</td>
+    <td>T032</td>
+    <td>Evaluación de persistencia móvil</td>
+    <td>Evaluar alternativas de persistencia local y sincronización de información para la aplicación móvil.</td>
+    <td>3 h</td>
+    <td>Mendoza Machoa, Lionel Snayder</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>SP02</td>
+    <td>Investigar tecnología externa para notificaciones móviles</td>
+    <td>T033</td>
+    <td>Evaluación de notificaciones móviles</td>
+    <td>Analizar alternativas tecnológicas para gestionar notificaciones asociadas a eventos relevantes del proyecto.</td>
+    <td>3 h</td>
+    <td>Pacheco Lavado, Rafael Agustin</td>
+    <td>Done</td>
   </tr>
 </table>
 
