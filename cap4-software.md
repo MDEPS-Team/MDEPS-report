@@ -2361,7 +2361,6 @@ La tabla descompone los escenarios existentes de 2.4.1 en trabajo técnico;
 no atribuye identificadores, horas o estados de tarjetas de Trello a
 actividades que no figuran en las fuentes consultadas.
 
-
 **Registro de tareas de ingeniería incorporado en main**
 
 <table border="1" cellspacing="0" cellpadding="5">
@@ -2392,7 +2391,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir la estructura para registrar recursos y visualizar su disponibilidad y capacidad dentro de los proyectos.</td>
     <td>4 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2401,7 +2400,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las funcionalidades para asignar recursos considerando su disponibilidad y capacidad.</td>
     <td>10 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US14</td>
@@ -2411,7 +2410,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Diseñar la interfaz que permita consultar información de los proyectos desde dispositivos móviles.</td>
     <td>4 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2420,7 +2419,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar la funcionalidad para consultar la información de los proyectos mediante dispositivos móviles.</td>
     <td>8 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US06</td>
@@ -2430,7 +2429,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir los campos y componentes necesarios para registrar bloqueos y observaciones asociados a las tareas.</td>
     <td>3 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2439,7 +2438,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las funcionalidades para registrar y consultar bloqueos y observaciones relacionadas con las tareas.</td>
     <td>6 h</td>
     <td>Fuentes Alvarez, Angiela Stephany</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US10</td>
@@ -2449,7 +2448,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir el flujo de interacción para capturar y adjuntar evidencias utilizando recursos disponibles en el dispositivo.</td>
     <td>4 h</td>
     <td>Guillen Giraldo, Mike Dylan</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2458,7 +2457,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar la funcionalidad para registrar y asociar evidencias a las actividades de los proyectos.</td>
     <td>8 h</td>
     <td>Mendoza Machoa, Lionel Snayder</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td>US15</td>
@@ -2468,7 +2467,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Definir los roles de usuario y los permisos correspondientes para controlar el acceso a las funcionalidades del sistema.</td>
     <td>4 h</td>
     <td>Pacheco Lavado, Rafael Agustin</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
   <tr>
     <td></td><td></td>
@@ -2477,7 +2476,7 @@ actividades que no figuran en las fuentes consultadas.
     <td>Desarrollar las reglas de autorización y asignación de permisos de acuerdo con los roles definidos.</td>
     <td>10 h</td>
     <td>Quiliano Motta, Kirk Douglas</td>
-    <td>Por confirmar</td>
+    <td>Done</td>
   </tr>
 </table>
 
@@ -2515,11 +2514,18 @@ La comparación de Git incluye `59a2dbb`, fechado el 09/11/2026 en Lima y regist
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date, Lima) |
 |:-----------|:-------|:----------|:---------------|:--------------------|:--------------------------|
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `feat/backend` | [`8da28f1`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/8da28f14aebf55aceb65a14a23d2c2f2d2b82bd8) | feat(network): sync collaboration-tasks, risks, user-settings and live analytics | — | 2026-11-29 20:17 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`00868ed`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/00868eddeae7f10f9286460f1724eea63589ac92) | Merge pull request #11 from MDEPS-Team/feat/backend | feat(network): sync collaboration-tasks, risks, user-settings and liv… | 2026-11-29 20:22 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`af29fc8`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/af29fc821e1ef967bda33728a10fb336a0828d3c) | chore: resolve merge conflicts keeping latest develop sync implementation | — | 2026-11-29 20:33 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `develop` | [`e606f97`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/e606f976d15d720f1f99bea3ea9fcabd78161dae) | fix: remove legacy files left over from main merge | — | 2026-11-29 20:38 |
-| [MDEPS-Front-End](https://github.com/MDEPS-Team/MDEPS-Front-End) | `main` | [`3bbfd4b`](https://github.com/MDEPS-Team/MDEPS-Front-End/commit/3bbfd4b0588ae7ed1ac38f48966d36814da5e6eb) | Merge pull request #12 from MDEPS-Team/develop | Develop | 2026-11-29 20:44 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`a2399a0`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/a2399a05b5972b6b7a478c4e2b72b6cbc2baabe3) | feat(health): add database-aware health check endpoint | — | 2026-11-29 19:07 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`19d2e75`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/19d2e75a2dcfd432a51e72abe34470ce1c64f3ee) | feat(swagger): add JWT Bearer security definition to OpenAPI | — | 2026-11-29 19:10 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`5b6e7ce`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/5b6e7ce79860d81a49f6945341642e1cca187cc7) | feat(profiles): add userId lookup endpoint and clean date validation | — | 2026-11-29 19:14 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`0fa8863`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/0fa88631876f9ba181f6951a109ceeb16dde5be9) | feat(settings): persist user preferences per userId in MySQL | — | 2026-11-29 19:22 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`3cb7bd5`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/3cb7bd56419df2ca2a712323f7fff432e9937879) | feat(projects): support userId filter, descending order and DELETE endpoint | — | 2026-11-29 19:26 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`2fc8359`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/2fc8359e400d0aabe81eaae5d07d0042383db04d) | feat(tasks): add mobile-friendly collaboration-tasks endpoints and safe defaults | — | 2026-11-29 19:32 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`e2b0859`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/e2b08598e3ecaf9754742b012cc6487ed71f6378) | feat(risks): implement POST, PUT and DELETE endpoints for mobile governance | — | 2026-11-29 19:37 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`bd44483`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/bd4448311c6123cdfcb8394c19765b1c7d732b1f) | feat(analytics): add live-summary endpoint computed from projects, tasks and risks | — | 2026-11-29 19:41 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`1000dc8`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/1000dc84c8c26d7065c853bdf958ce932889eb60) | feat(core): standardize ProblemDetails error responses and mobile JSON options | — | 2026-11-29 19:44 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `feat/mobile-api-enhancements` | [`ef3c1c0`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/ef3c1c06962c3734ad60af45c9a2d1de47b0b152) | feat(api): add single-item GET by id endpoints for tasks and risks | — | 2026-11-29 19:47 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `develop` | [`03ef50a`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/03ef50a78190c71e58122bd59858d4047777d7db) | Merge pull request #2 from MDEPS-Team/feat/mobile-api-enhancements | Feat/mobile api enhancements | 2026-11-29 19:49 |
+| [MDEPS-Back-End](https://github.com/MDEPS-Team/MDEPS-Back-End) | `main` | [`f96a586`](https://github.com/MDEPS-Team/MDEPS-Back-End/commit/f96a58613b3392d104b57a6a99e9ba7eb16107a1) | Merge pull request #3 from MDEPS-Team/develop | Develop | 2026-11-29 19:50 |
 
 **Flutter** · [Comparación desde AV2](https://github.com/MDEPS-Team/MDEPS-flutter/compare/c26c691b54023bbb9e85c04bcd7548ae78e709cd...3bab43df5482b8909e38c31574716a4eea01ee7b)
 
@@ -2684,6 +2690,23 @@ Se comprobaron las publicaciones de la landing y el backend mediante registros d
 
 <a id="4239-team-collaboration-insights-during-sprint"></a>
 #### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La ejecución del Sprint 3 estuvo orientada a dar continuidad al desarrollo e integración de los componentes de MDEPS, mediante la coordinación de las actividades técnicas del equipo, la gestión de versiones y el seguimiento de las contribuciones registradas en los repositorios del proyecto.
+
+El trabajo colaborativo del equipo se apoyó en los siguientes aspectos:
+
+- **Integración de componentes:** Se coordinaron las actividades de desarrollo e integración de los componentes del sistema para mantener la continuidad del trabajo técnico.
+- **Desarrollo colaborativo:** Los integrantes contribuyeron en las actividades asignadas de acuerdo con la planificación de la iteración y las necesidades identificadas en el proyecto.
+- **Gestión de versiones:** Se utilizaron repositorios GitHub para registrar los cambios realizados y mantener un historial de las contribuciones técnicas.
+- **Integración de cambios:** Los procesos de integración y los Pull Requests permitieron organizar y consolidar los cambios registrados en los repositorios.
+- **Documentación técnica:** Se mantuvo el registro documental relacionado con las actividades de desarrollo y los avances de la iteración.
+- **Seguimiento de contribuciones:** Los registros de GitHub permitieron identificar la actividad desarrollada por los integrantes y disponer de información para el seguimiento de la colaboración durante el Sprint 3.
+
+### Analíticos de GitHub — Sprint 3
+
+Los analíticos de GitHub constituyen un respaldo complementario para el seguimiento de la actividad técnica del Sprint 3, permitiendo visualizar los commits registrados, la participación de los integrantes, las contribuciones individuales y los procesos de integración realizados en los repositorios del proyecto.
+
+Estas métricas permiten complementar la documentación de las actividades planificadas y contrastar los registros de contribución con el trabajo documentado durante la iteración.
 
 <a id="4-2-3-9-team-collaboration-insights-during-sprint"></a>
 
