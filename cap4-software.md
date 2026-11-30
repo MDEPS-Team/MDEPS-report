@@ -2010,14 +2010,14 @@ presenta como generación de PDF o XLSX.
 
 La captura muestra el rediseño integrado durante AV2. La integración Android con la API se describe en el reporte de participación y los commits de 4.2.2.4.
 
-#### Planes y precios
-![Planes y precios de Vantage PMO](../assets/vantage-planes-precios.png)
+### Planes y precios
+![Planes y precios de Vantage PMO](assets/vantage-planes-precios.png)
 
-#### Asistente IA y estado del portafolio
-![Asistente IA y estado del portafolio](../assets/vantage-asistente-ia-estado-portafolio.png)
+### Asistente IA y estado del portafolio
+![Asistente IA y estado del portafolio](assets/vantage-asistente-ia-estado-portafolio.png)
 
-#### Asistente IA para planificación de proyectos
-![Asistente IA para planificación de proyectos](../assets/vantage-asistente-ia-plan-proyecto.png)
+### Asistente IA para planificación de proyectos
+![Asistente IA para planificación de proyectos](assets/vantage-asistente-ia-plan-proyecto.png)
 
 <a id="4227-services-documentation-evidence-for-sprint-review"></a>
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
