@@ -2761,10 +2761,10 @@ consultados no incorporan cambios posteriores a esos cortes.
 
 | **Repository** | **Referencia de comparación** | **Commits posteriores en main identificados** |
 |:---------------|:-----------------------------|:--------------------------------------------:|
-| MDEPS-Back-End | ee8bf96 | 0 |
-| MDEPS-Front-End | 6bcaad1 | 0 |
-| MDEPS-flutter | c26c691 | 0 |
-| MDEPS-Landing-page | 9c3c684 | 0 |
+| MDEPS-Back-End | ee8bf96 | 15 |
+| MDEPS-Front-End | 6bcaad1 | 12 |
+| MDEPS-flutter | c26c691 | 13 |
+| MDEPS-Landing-page | 9c3c684 | 6 |
 
 Este recuento compara versiones consultadas; no representa un conteo de
 horas ni demuestra ausencia de trabajo fuera de main. Los aportes y
